@@ -1,8 +1,8 @@
-# career-radar - 2026-11-30 11:10 UTC
+# career-radar - 2026-12-01 11:11 UTC
 Sources OK: 11/12
 
 
-## 75%+ match, strongest-fit postings (51)
+## 75%+ match, strongest-fit postings (52)
 - 99% AI Infrastructure Platform Engineer @ Niuro (Remote) https://www.getonbrd.com/jobs/ai-infrastructure-platform-engineer-niuro-remote-e893
 - 99% Senior AI Engineer (GenAI, Python, LLMs) / Sector Bancario @ Devsu (Remote) https://www.getonbrd.com/jobs/senior-ai-engineer-genai-python-llms-sector-bancario-devsu-remote
 - 99% Senior Platform Engineering Manager | SRE & DevOps Lead @ Electronic Arts (Madrid, Comunidad de Madrid, España) https://www.adzuna.es/details/5974957911?utm_medium=api&utm_source=4076fe36
@@ -17,9 +17,9 @@ Sources OK: 11/12
 - 99% Senior DevOps Engineer @ Epicor (Monterrey, Nuevo León, México) https://www.adzuna.com.mx/details/5958318401?utm_medium=api&utm_source=4076fe36
 - 95% SRE / DevOps Engineer @ BC Tecnología (Remote) https://www.getonbrd.com/jobs/sre-devops-engineer-bc-tecnologia-remote
 - 95% Senior AI Reliability Engineer - LLMOps - Agentic AI @ ERNI Spain (Barcelona, España) https://www.adzuna.es/details/5976577199?utm_medium=api&utm_source=4076fe36
-- 95% Automation Engineer (Híbrido 3x2, Las Condes) @ ProntoPaga (Chile) https://www.getonbrd.com/jobs/automation-engineer-hibrido-3x2-las-condes-prontopaga-santiago
+- 95% Senior AI Reliability Engineer - LLMOps - Agentic AI @ ERNI (Barcelona, Cataluña, España) https://www.adzuna.es/details/5983309733?utm_medium=api&utm_source=4076fe36
 
-## Track D - US (sponsorship not guaranteed, check per-role) (127)
+## Track D - US (sponsorship not guaranteed, check per-role) (130)
 - AWS Infrastructure Engineer @ Niuro (Remote) s14 https://www.getonbrd.com/jobs/aws-infrastructure-engineer-niuro-remote
 - DevOps Engineer @ Pavago (México) s13 https://www.adzuna.com.mx/details/5980045096?utm_medium=api&utm_source=4076fe36
 - DevOps Engineer @ Pavago (Brasil) s13 https://www.adzuna.com.br/details/5980044767?utm_medium=api&utm_source=4076fe36
@@ -37,33 +37,33 @@ Sources OK: 11/12
 - Senior Manager, Software Engineering - AI Developer Productivity (Dev Agents and SRE AI) @ Samsara (Remote - US) s8 https://www.samsara.com/company/careers/roles/8374911?gh_jid=8374911
 - Engineering Manager, Client Platform Engineering @ OpenAI (San Francisco) s8 https://jobs.ashbyhq.com/openai/5df9e349-f8e1-4cfd-ba20-ec9e4115d564
 - Applied AI Engineer @ Workos (United States & Canada) s8 https://jobs.ashbyhq.com/workos/5e650527-d8dd-413a-9cfb-d7d68143274b
-- Director, DevCon Platform Engineering @ Marriott (Bethesda, Montgomery County, US) s8 https://www.adzuna.com/details/5949178114?utm_medium=api&utm_source=4076fe36
-- Senior AI Agent Engineer @ Weekday AI (US) s8 https://www.adzuna.com/details/5730411385?utm_medium=api&utm_source=4076fe36
 - Applied AI Engineer, API Platform, Digital Natives @ OpenAI (San Francisco) s7 https://jobs.ashbyhq.com/openai/5c3a17db-62f1-4145-93b0-2f207d4d4af8
+- Director, Product Management — Forward Deployed Engineering, AWS Forward Deployed Engineering (FDE) @ Amazon (Boston, Massachusetts, USA) s7 https://www.amazon.jobs/en/jobs/10608682/director-product-management-forward-deployed-engineering-aws-forward-deployed-engineering-fde
+- Senior Security Engineer, Forward Deployed Engineering, AWS Forward Deployed Engineering @ Amazon (Dallas, Texas, USA) s7 https://www.amazon.jobs/en/jobs/10552912/senior-security-engineer-forward-deployed-engineering-aws-forward-deployed-engineering
 
-## Track C - Europe (sponsorship not guaranteed, check per-role) (441)
+## Track C - Europe (sponsorship not guaranteed, check per-role) (429)
 - Senior Platform Engineering Manager | SRE & DevOps Lead @ Electronic Arts (Madrid, Comunidad de Madrid, España) s23 https://www.adzuna.es/details/5974957911?utm_medium=api&utm_source=4076fe36
 - Senior Site Reliability Engineer, Agent Engine @ MongoDB (Dublin) s20 https://www.mongodb.com/careers/job/?gh_jid=8366599
 - Senior AI Reliability Engineer - LLMOps - Agentic AI @ ERNI Spain (Barcelona, España) s19 https://www.adzuna.es/details/5976577199?utm_medium=api&utm_source=4076fe36
+- Senior AI Reliability Engineer - LLMOps - Agentic AI @ ERNI (Barcelona, Cataluña, España) s19 https://www.adzuna.es/details/5983309733?utm_medium=api&utm_source=4076fe36
 - Senior Agentic AI Engineer (ID: 4145) @ STAFIDE (Amsterdam, Noord-Holland, Nederland) s18 https://www.adzuna.nl/details/5975771685?utm_medium=api&utm_source=4076fe36
 - Cloud & Infrastructure SRE Manager @ Mat Cze Materialise Sro (Barcelona, Cataluña, España) s17 https://www.adzuna.es/details/5944874749?utm_medium=api&utm_source=4076fe36
+- DevOps Engineer @ Ocho (Belfast, Northern Ireland, UK) s16 https://www.adzuna.co.uk/jobs/land/ad/5968121750?se=ROPVs3ft8RGcKPwAAL_ZKg&utm_medium=api&utm_source=4076fe36&v=BD319681C1C67C893017D9A6C0AC3748984531BB
 - DevOps Engineer @ Ocho People (County Antrim, Northern Ireland, UK) s16 https://www.adzuna.co.uk/jobs/details/5968767250?utm_medium=api&utm_source=4076fe36
-- DevOps Engineer @ Ocho (Belfast, Northern Ireland, UK) s16 https://www.adzuna.co.uk/jobs/details/5968121750?utm_medium=api&utm_source=4076fe36
 - Director of Engineering, AI Agents @ deCircle (UK) s16 https://www.adzuna.co.uk/jobs/details/5978576583?utm_medium=api&utm_source=4076fe36
-- DevOps Engineer (m/w/d) @ TÜV NORD Service GmbH & Co. KG (Bahrenfeld, Hamburg, Deutschland) s16 https://www.adzuna.de/land/ad/5936616765?se=JlnGlK7s8RGtEdVuvcHfTA&utm_medium=api&utm_source=4076fe36&v=2B89C7A14981D63ABF11C156CA5E155BED340983
 - AI Platform Engineer - akquinet ONE Solutions GmbH @ akquinet ONE Solutions GmbH (Hamburg, Deutschland) s16 https://www.adzuna.de/details/5980802008?utm_medium=api&utm_source=4076fe36
 - Senior Site Reliability Engineer (SRE) @ Mirantis (Barcelona, Cataluña, España) s16 https://www.adzuna.es/details/5955338637?utm_medium=api&utm_source=4076fe36
 - Senior SRE Lead: Reliability & Observability Champion @ Gartner Inc. (Barcelona, Cataluña, España) s16 https://www.adzuna.es/details/5974961816?utm_medium=api&utm_source=4076fe36
+- Cloud and Platform Engineer @ SwissPeak Partners GmbH (Zurich, Zürich, Switzerland) s15 https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-380447
 - Senior SRE: Hybrid Cloud Reliability & Automation Leader @ Netquest (Barcelona, Cataluña, España) s15 https://www.adzuna.es/details/5974984398?utm_medium=api&utm_source=4076fe36
+- Senior AI Reliability Engineer - LLMOps & Agentic AI @ ERNI (Barcelona, Cataluña, España) s15 https://www.adzuna.es/details/5983292847?utm_medium=api&utm_source=4076fe36
 - Senior AI Platform Engineer: Kubernetes, GPU & MLOps @ Evoila (Madrid, Comunidad de Madrid, España) s15 https://www.adzuna.es/details/5927287123?utm_medium=api&utm_source=4076fe36
-- Senior Site Reliability / Gitops Engineer @ Canonical_Managed_Posts (Paris) s14 https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/senior-site-reliability-gitops-engineer-paris-104986
 - Staff Software Engineer - Databases SRE | Germany | Remote @ Grafana Labs (Germany (Remote)) s14 https://job-boards.greenhouse.io/grafanalabs/jobs/6103688004
 - Staff Software Engineer - Databases SRE | Ireland | Remote @ Grafana Labs (Republic of Ireland (Remote)) s14 https://job-boards.greenhouse.io/grafanalabs/jobs/6107502004
 - Staff Software Engineer - Databases SRE | Spain | Remote @ Grafana Labs (Spain (Remote)) s14 https://job-boards.greenhouse.io/grafanalabs/jobs/6103685004
 - Staff Software Engineer - Databases SRE | Sweden | Remote @ Grafana Labs (Sweden (Remote)) s14 https://job-boards.greenhouse.io/grafanalabs/jobs/6103687004
-- Senior Site Reliability Engineer (SRE) @ 1GLOBAL (Berlin, Deutschland) s14 https://www.adzuna.de/details/5794029800?utm_medium=api&utm_source=4076fe36
 
-## Track E - LatAm/Chile (no relocation needed) (342)
+## Track E - LatAm/Chile (no relocation needed) (344)
 - Senior AI Lead (GenAI & Agentic AI) @ Encora (México) s23 https://www.adzuna.com.mx/details/5975246635?utm_medium=api&utm_source=4076fe36
 - SRE Engineer (Site Reliability Engineer) @ Factor IT (Colombia) s21 https://www.getonbrd.com/jobs/sre-engineer-site-reliability-engineer-factor-it-bogota
 - DevOps Engineer / Cloud Engineer (LATAM) @ BC Tecnología (Remote) s20 https://www.getonbrd.com/jobs/devops-engineer-cloud-engineer-latam-bc-tecnologia-remote
@@ -85,7 +85,7 @@ Sources OK: 11/12
 - AI Engineer LLM  AI Agents  RAG (USD-based pay) - Full Stack | Pleno @ ProgramaThor (Brasil) s16 https://www.adzuna.com.br/details/5980438652?utm_medium=api&utm_source=4076fe36
 - Developer Platform Engineer (LATAM) @ BC Tecnología (Remote) s15 https://www.getonbrd.com/jobs/developer-platform-engineer-latam-bc-tecnologia-remote
 
-## Track B - Remote/income (384)
+## Track B - Remote/income (377)
 - AI Infrastructure Platform Engineer @ Niuro (Remote) s29 https://www.getonbrd.com/jobs/ai-infrastructure-platform-engineer-niuro-remote-e893
 - Senior AI Engineer (GenAI, Python, LLMs) / Sector Bancario @ Devsu (Remote) s23 https://www.getonbrd.com/jobs/senior-ai-engineer-genai-python-llms-sector-bancario-devsu-remote
 - Forward Deployed AI Engineer @ Devsu (Remote) s21 https://www.getonbrd.com/jobs/forward-deployed-ai-engineer-devsu-remote
@@ -94,11 +94,9 @@ Sources OK: 11/12
 - Site Reliability Engineer (gn) – fully remote @ Experis (Eschborn, Main-Taunus-Kreis, Deutschland) s20 https://www.adzuna.de/details/5948283012?utm_medium=api&utm_source=4076fe36
 - SRE / DevOps Engineer @ BC Tecnología (Remote) s19 https://www.getonbrd.com/jobs/sre-devops-engineer-bc-tecnologia-remote
 - Senior Agentic AI Engineer @ BC Tecnología (Remote) s16 https://www.getonbrd.com/jobs/senior-agentic-ai-engineer-bc-tecnologia-remote
-- DevOps Site Reliability Engineer @ Intermountain Health (Topeka, Shawnee County, US) s16 https://www.adzuna.com/details/5980774781?utm_medium=api&utm_source=4076fe36
 - Developer Platform Engineer (LATAM) @ BC Tecnología (Remote) s15 https://www.getonbrd.com/jobs/developer-platform-engineer-latam-bc-tecnologia-remote
 - AI Automation Engineer — Contract @ Blupax Pharmaceuticals (Remote) s15 https://www.getonbrd.com/jobs/ai-automation-engineer-contract-blupax-pharmaceuticals-remote
 - Machine Learning Engineer con Enfoque en IA Generativa @ Improving (Remote) s15 https://www.getonbrd.com/jobs/machine-learning-engineer-con-enfoque-en-ia-generativa-improving-remote
-- Senior Site Reliability Engineer (SRE) @ Nebius (Europe,  Israel) s14 https://jobicy.com/jobs/164830-senior-site-reliability-engineer-sre-2
 - Staff Software Engineer - Databases SRE | Germany | Remote @ Grafana Labs (Germany (Remote)) s14 https://job-boards.greenhouse.io/grafanalabs/jobs/6103688004
 - Staff Software Engineer - Databases SRE | Ireland | Remote @ Grafana Labs (Republic of Ireland (Remote)) s14 https://job-boards.greenhouse.io/grafanalabs/jobs/6107502004
 - Staff Software Engineer - Databases SRE | Spain | Remote @ Grafana Labs (Spain (Remote)) s14 https://job-boards.greenhouse.io/grafanalabs/jobs/6103685004
@@ -106,6 +104,8 @@ Sources OK: 11/12
 - Staff Software Engineer - Databases SRE | UK | Remote @ Grafana Labs (United Kingdom (Remote)) s14 https://job-boards.greenhouse.io/grafanalabs/jobs/6101637004
 - Site Reliability Engineer (SRE) @ BC Tecnología (Remote) s14 https://www.getonbrd.com/jobs/site-reliability-engineer-sre-bc-tecnologia-remote
 - AWS Infrastructure Engineer @ Niuro (Remote) s14 https://www.getonbrd.com/jobs/aws-infrastructure-engineer-niuro-remote
+- Senior Full-Stack AI Engineer (Healthcare / Health Tech) @ Niuro (Remote) s14 https://www.getonbrd.com/jobs/senior-full-stack-ai-engineer-healthcare-health-tech-niuro-remote
+- DevOps Engineer @ Experis UK (UK) s14 https://www.adzuna.co.uk/jobs/details/5970720613?utm_medium=api&utm_source=4076fe36
 
 ## Companies with a real match today - browse their full career page
 - 1Password: https://jobs.ashbyhq.com/1password
@@ -114,6 +114,7 @@ Sources OK: 11/12
 - Anthropic: https://job-boards.greenhouse.io/anthropic
 - Asana: https://job-boards.greenhouse.io/asana
 - CircleCI: https://job-boards.greenhouse.io/circleci
+- Cohere: https://jobs.ashbyhq.com/cohere
 - Coinbase: https://job-boards.greenhouse.io/coinbase
 - Cribl: https://job-boards.greenhouse.io/cribl
 - Datadog: https://job-boards.greenhouse.io/datadog
