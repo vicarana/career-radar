@@ -1,49 +1,49 @@
 {
-  "generated": "2026-12-22 03:54 UTC",
+  "generated": "2026-12-22 11:14 UTC",
   "sources_ok": 10,
   "sources_total": 13,
   "stats": {
-    "total": 1484,
-    "unique": 1120,
-    "track_b": 482,
-    "track_c": 402,
+    "total": 1474,
+    "unique": 1110,
+    "track_b": 479,
+    "track_c": 398,
     "track_d": 182,
-    "track_e": 418,
-    "grade_a": 237,
-    "grade_b": 220,
+    "track_e": 415,
+    "grade_a": 235,
+    "grade_b": 225,
     "visa": 5,
     "us_sponsor_confirmed": 4,
     "match_75plus": 189
   },
   "funnel": {
-    "fetched": 18636,
-    "unique": 17178,
-    "score_ok": 5771,
+    "fetched": 18984,
+    "unique": 17399,
+    "score_ok": 5780,
     "title_ok": 3122,
-    "title_senior": 1703,
-    "title_unstated": 1419,
-    "comp_ok": 2629,
-    "collapsed": 446,
+    "title_senior": 1697,
+    "title_unstated": 1425,
+    "comp_ok": 2624,
+    "collapsed": 443,
     "fetched_by_source": {
       "remotive": 234,
       "jobicy": 150,
       "arbeitnow": 300,
       "remoteok": 99,
-      "greenhouse": 8100,
-      "lever": 365,
-      "ashby": 2374,
-      "workday": 1048,
+      "greenhouse": 8091,
+      "lever": 364,
+      "ashby": 2376,
+      "workday": 1439,
       "getonboard": 128,
-      "himalayas": 151,
-      "amazon": 457,
-      "microsoft": 740,
+      "himalayas": 153,
+      "amazon": 456,
+      "microsoft": 703,
       "adzuna_us": 866,
-      "adzuna_gb": 862,
-      "adzuna_de": 704,
+      "adzuna_gb": 863,
+      "adzuna_de": 705,
       "adzuna_nl": 626,
       "adzuna_es": 600,
       "adzuna_mx": 408,
-      "adzuna_br": 424
+      "adzuna_br": 423
     },
     "truncated": [
       "adzuna:br",
@@ -74,13 +74,16 @@
       "microsoft:devops engineer",
       "microsoft:director of ai",
       "microsoft:head of ai",
-      "microsoft:llm engineer",
+      "microsoft:machine learning engineer",
       "microsoft:platform engineer",
-      "microsoft:senior ai engineer",
       "microsoft:senior ai lead",
+      "microsoft:senior sre lead",
       "microsoft:site reliability engineer",
       "microsoft:vp of ai",
-      "workday:nvidia:director of ai",
+      "workday:nvidia:ai platform engineer",
+      "workday:nvidia:llm engineer",
+      "workday:nvidia:machine learning engineer",
+      "workday:nvidia:senior ai engineer",
       "workday:nvidia:site reliability engineer",
       "workday:salesforce:agentic ai engineer",
       "workday:salesforce:ai agent engineer",
@@ -520,26 +523,6 @@
           "Title match: agentic ai",
           "Reliability",
           "Platform"
-        ],
-        "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Senior Machine Learning Engineer",
-        "company": "Blanc Labs",
-        "location": "Colombia",
-        "url": "https://himalayas.app/companies/blanc-labs/jobs/senior-machine-learning-engineer-4841476643?utm_source=api",
-        "score": 30,
-        "grade": "A",
-        "match": 99,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: machine learning engineer",
-          "Differentiator: Sso",
-          "Reliability"
         ],
         "level": "senior",
         "salary_min": null,
@@ -1302,6 +1285,26 @@
         "comp_disclosed": false
       },
       {
+        "title": "Technical Engineering Manager - Cloud/Dev Ops, Remote: Colombia - Costa Rica , F",
+        "company": "Gorilla Logic",
+        "location": "Colombia, Costa Rica",
+        "url": "https://himalayas.app/companies/gorilla-logic/jobs/technical-engineering-manager-cloud-dev-ops-remote-colombia-costa-rica-f?utm_source=api",
+        "score": 19,
+        "grade": "A",
+        "match": 95,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: engineering manager",
+          "Site Reliability",
+          "Reliability"
+        ],
+        "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
         "title": "Technical Engineering Manager - SD, Remote: Colombia - Costa Rica, Fulltime",
         "company": "Gorilla Logic",
         "location": "Colombia, Costa Rica",
@@ -1569,27 +1572,6 @@
         "comp_disclosed": false
       },
       {
-        "title": "Snr. Site Reliability Engineer (Remote in Brazil)",
-        "company": "KnowBe4, Inc.",
-        "location": "Brazil",
-        "url": "https://jobicy.com/jobs/163409-snr-site-reliability-engineer-remote-in-brazil",
-        "score": 14,
-        "grade": "A",
-        "match": 70,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: site reliability",
-          "Site Reliability",
-          "Reliability",
-          "Level not stated"
-        ],
-        "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
         "title": "Staff Software Engineer - Databases SRE | Germany | Remote",
         "company": "Grafana Labs",
         "location": "Germany (Remote)",
@@ -1816,7 +1798,7 @@
         "title": "Site Reliability Engineer",
         "company": "Brooksource",
         "location": "North Carolina, US",
-        "url": "https://www.adzuna.com/land/ad/5970786039?se=WuSISrv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=048968634D0416A32BCE9E246E2BBC7769B7163C",
+        "url": "https://www.adzuna.com/land/ad/5970786039?se=5BR0nvj98RG4ZZLyTyzW8A&utm_medium=api&utm_source=4076fe36&v=048968634D0416A32BCE9E246E2BBC7769B7163C",
         "score": 14,
         "grade": "A",
         "match": 70,
@@ -1837,7 +1819,7 @@
         "title": "Remote-Site Reliability Engineer",
         "company": "Cherokee Federal",
         "location": "US",
-        "url": "https://www.adzuna.com/land/ad/5981138350?se=WuSISrv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=D3DF043AC3A8FC5FC06EF1B656795BE85933F0C4",
+        "url": "https://www.adzuna.com/land/ad/5981138350?se=5BR0nvj98RG4ZZLyTyzW8A&utm_medium=api&utm_source=4076fe36&v=D3DF043AC3A8FC5FC06EF1B656795BE85933F0C4",
         "score": 14,
         "grade": "A",
         "match": 70,
@@ -1858,7 +1840,7 @@
         "title": "Platform Engineer",
         "company": "Charter Global, Inc.",
         "location": "US",
-        "url": "https://www.adzuna.com/land/ad/6016474242?se=EvMqS7v98RGciIjD5E_brA&utm_medium=api&utm_source=4076fe36&v=47DADCD9F81A87F29CCAF6C6BCAF3C746756FFEC",
+        "url": "https://www.adzuna.com/land/ad/6016474242?se=LLAcn_j98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=47DADCD9F81A87F29CCAF6C6BCAF3C746756FFEC",
         "score": 14,
         "grade": "A",
         "match": 70,
@@ -1921,7 +1903,7 @@
         "title": "Site Reliability Engineer",
         "company": "Apolis",
         "location": "Fort Belvoir, Fairfax County, US",
-        "url": "https://www.adzuna.com/land/ad/6016470783?se=WuSISrv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=2C010DC56DF252791DBFB7D28C15C816E85EA660",
+        "url": "https://www.adzuna.com/land/ad/6016470783?se=5BR0nvj98RG4ZZLyTyzW8A&utm_medium=api&utm_source=4076fe36&v=2C010DC56DF252791DBFB7D28C15C816E85EA660",
         "score": 13,
         "grade": "B",
         "match": 65,
@@ -2444,6 +2426,27 @@
         "comp_disclosed": false
       },
       {
+        "title": "Mid-level DevOps Engineer - Brazil",
+        "company": "AlphaSights",
+        "location": "Brazil",
+        "url": "https://himalayas.app/companies/alphasights/jobs/mid-level-devops-engineer-brazil?utm_source=api",
+        "score": 12,
+        "grade": "B",
+        "match": 60,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: devops",
+          "SRE",
+          "Devops",
+          "Level not stated"
+        ],
+        "level": "unstated",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
         "title": "Chief Technology Officer (CTO) iGaming Crypto - Estonia or Remote",
         "company": "Recruiter4you",
         "location": "Armenia, Austria, Bulgaria, Estonia, Finland, Latvia, Malta, Peru, Portugal, Serbia, South Africa, Spain",
@@ -2487,7 +2490,7 @@
         "title": "Site Reliability Engineer",
         "company": "ITBrainiac Inc",
         "location": "Elkins Park, Montgomery County, US",
-        "url": "https://www.adzuna.com/land/ad/6016268950?se=WuSISrv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=F12417C5BDD54BE05240C79C526F90E883568860",
+        "url": "https://www.adzuna.com/land/ad/6016268950?se=5BR0nvj98RG4ZZLyTyzW8A&utm_medium=api&utm_source=4076fe36&v=F12417C5BDD54BE05240C79C526F90E883568860",
         "score": 12,
         "grade": "B",
         "match": 60,
@@ -2529,7 +2532,7 @@
         "title": "Platform Engineer / DevOps (m/w/d)",
         "company": "Medical AI Analytics and Information GmbH",
         "location": "Berlin, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5995842156?se=luugWLv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=2EC09583BD2CF572F6A3F019BAB7466650CA73B0",
+        "url": "https://www.adzuna.de/land/ad/5995842156?se=WFersPj98RG1huv9FxMNRw&utm_medium=api&utm_source=4076fe36&v=2EC09583BD2CF572F6A3F019BAB7466650CA73B0",
         "score": 12,
         "grade": "B",
         "match": 60,
@@ -2622,6 +2625,26 @@
           "Title match: site reliability",
           "Differentiator: Identity",
           "Site Reliability"
+        ],
+        "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
+        "title": "Senior Python Engineer – AI Agents for B2B Sales",
+        "company": "enmit",
+        "location": "Berlin",
+        "url": "https://www.arbeitnow.com/jobs/companies/enmit/senior-python-engineer-ai-agents-for-b2b-sales-berlin-129334",
+        "score": 10,
+        "grade": "B",
+        "match": 50,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: ai agent",
+          "Python",
+          "Ai Agent"
         ],
         "level": "senior",
         "salary_min": null,
@@ -2873,7 +2896,7 @@
         "title": "Platform Engineer",
         "company": "CFS",
         "location": "Schiller Park, Cook County, US",
-        "url": "https://www.adzuna.com/details/6001965067?utm_medium=api&utm_source=4076fe36",
+        "url": "https://www.adzuna.com/land/ad/6001965067?se=LLAcn_j98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=63877510269E8EC1650E7E020C88277A686374E0",
         "score": 10,
         "grade": "B",
         "match": 50,
@@ -2914,7 +2937,7 @@
         "title": "Mid-Level Agentic AI Engineer",
         "company": "Kanshe Infotech",
         "location": "US",
-        "url": "https://www.adzuna.com/land/ad/6016109023?se=wmOiTrv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=A5AE776BACAD596B63FA75C4C82BBDCF9F217480",
+        "url": "https://www.adzuna.com/land/ad/6016109023?se=Qljco_j98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=A5AE776BACAD596B63FA75C4C82BBDCF9F217480",
         "score": 10,
         "grade": "B",
         "match": 50,
@@ -3100,7 +3123,7 @@
         "title": "GCP DevOps Engineer",
         "company": "Harnham - Data & Analytics Recruitment",
         "location": "London, UK",
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/5993808442?se=DmuhUbv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=670347E8DC6268C4D3016C7BF94CDBF52ABA782D",
+        "url": "https://www.adzuna.co.uk/jobs/details/5993808442?utm_medium=api&utm_source=4076fe36",
         "score": 9,
         "grade": "C",
         "match": 45,
@@ -3404,31 +3427,10 @@
         "comp_disclosed": false
       },
       {
-        "title": "Prompt Engineer",
-        "company": "Monest",
-        "location": "Brazil",
-        "url": "https://himalayas.app/companies/monest/jobs/prompt-engineer?utm_source=api",
-        "score": 8,
-        "grade": "C",
-        "match": 40,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: prompt engineer",
-          "Differentiator: Sso",
-          "LLM",
-          "Level not stated"
-        ],
-        "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
         "title": "DevOps Engineer",
         "company": "SAIC",
         "location": "Triana, Madison County, US",
-        "url": "https://www.adzuna.com/land/ad/5964293602?se=Mv3TSrv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=BC726840F0E2DB1ACEB076FE7653C502CFDDF49E",
+        "url": "https://www.adzuna.com/land/ad/5964293602?se=9CDLnvj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=BC726840F0E2DB1ACEB076FE7653C502CFDDF49E",
         "score": 8,
         "grade": "C",
         "match": 40,
@@ -3470,7 +3472,7 @@
         "title": "Principal Site Reliability Engineer",
         "company": "Ocho",
         "location": "Belfast, Northern Ireland, UK",
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/5980210500?se=-uBTUbv98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=8546CE59457DA957162591D1C7B22AE164931F66",
+        "url": "https://www.adzuna.co.uk/jobs/land/ad/5980210500?se=XC5rp_j98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=8546CE59457DA957162591D1C7B22AE164931F66",
         "score": 8,
         "grade": "C",
         "match": 40,
@@ -3792,7 +3794,7 @@
         "title": "AI Platform Engineer",
         "company": "Apex Systems",
         "location": "Orlando, Orange County, US",
-        "url": "https://www.adzuna.com/land/ad/6010368141?se=3ICcT7v98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=222A6F1FB47F7D52B96F55DFE6EB8F2E4B72710A",
+        "url": "https://www.adzuna.com/land/ad/6010368141?se=5rtLpfj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=222A6F1FB47F7D52B96F55DFE6EB8F2E4B72710A",
         "score": 7,
         "grade": "C",
         "match": 35,
@@ -3808,6 +3810,25 @@
         "salary_min": 95045.73,
         "salary_max": 95045.73,
         "comp_disclosed": true
+      },
+      {
+        "title": "Staff ML/AI Platform Engineer",
+        "company": "BetterHelp",
+        "location": "USA",
+        "url": "https://jobicy.com/jobs/163642-staff-ml-ai-platform-engineer",
+        "score": 6,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: platform engineer",
+          "Platform"
+        ],
+        "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
       },
       {
         "title": "QA Automation Engineer, Oracle ERP",
@@ -3867,48 +3888,6 @@
           "Platform"
         ],
         "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Infrastructure Engineer (Brazil)",
-        "company": "Articul8",
-        "location": "Brazil",
-        "url": "https://jobicy.com/jobs/151020-infrastructure-engineer-brazil",
-        "score": 6,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: infrastructure engineer",
-          "Platform",
-          "LLM",
-          "Level not stated"
-        ],
-        "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "AI Engineer",
-        "company": "Ent",
-        "location": "Canada,  USA",
-        "url": "https://jobicy.com/jobs/170186-ai-engineer-8",
-        "score": 6,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: ai engineer",
-          "Platform",
-          "Incident",
-          "Level not stated"
-        ],
-        "level": "unstated",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -5124,6 +5103,26 @@
         "comp_disclosed": false
       },
       {
+        "title": "Senior Account Manager, Agentic AI Cyber Platform — UK&I",
+        "company": "NVIDIA",
+        "location": "UK, Remote",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/UK-Remote/Agentic-AI-Platform-Senior-Account-Manager-UK-I_JR2024082",
+        "score": 6,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: agentic ai",
+          "Platform",
+          "Agentic Ai"
+        ],
+        "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
         "title": "DevOps Engineer",
         "company": "Improving",
         "location": "Remote",
@@ -5158,26 +5157,6 @@
           "Title match: automation engineer",
           "Automation",
           "Python"
-        ],
-        "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "IT Project Manager, CTO's Operating Partner",
-        "company": "Power Digital Marketing",
-        "location": "Brazil",
-        "url": "https://himalayas.app/companies/power-digital-marketing/jobs/it-project-manager-cto-s-operating-partner-3425010766?utm_source=api",
-        "score": 6,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: cto",
-          "Differentiator: Identity",
-          "RAG"
         ],
         "level": "senior",
         "salary_min": null,
@@ -5225,6 +5204,26 @@
         "comp_disclosed": false
       },
       {
+        "title": "IT Project Manager, CTO's Operating Partner",
+        "company": "Power Digital Marketing",
+        "location": "Brazil",
+        "url": "https://himalayas.app/companies/power-digital-marketing/jobs/it-project-manager-cto-s-operating-partner-3425010766?utm_source=api",
+        "score": 6,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: cto",
+          "Differentiator: Identity",
+          "RAG"
+        ],
+        "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
         "title": "AI Engineer (LLM Applications)",
         "company": "Wansom AI",
         "location": "Worldwide",
@@ -5249,7 +5248,7 @@
         "title": "Platform Engineer",
         "company": "Swoon Group",
         "location": "Schiller Park, Cook County, US",
-        "url": "https://www.adzuna.com/land/ad/5953614976?se=EvMqS7v98RGciIjD5E_brA&utm_medium=api&utm_source=4076fe36&v=633552A12508A23095DCA46D2C5B5A3D6823AE0F",
+        "url": "https://www.adzuna.com/land/ad/5953614976?se=LLAcn_j98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=633552A12508A23095DCA46D2C5B5A3D6823AE0F",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5264,6 +5263,26 @@
         "level": "unstated",
         "salary_min": 125900.36,
         "salary_max": 125900.36,
+        "comp_disclosed": true
+      },
+      {
+        "title": "Senior Platform Engineer",
+        "company": "Eliassen Group",
+        "location": "Derwood, Montgomery County, US",
+        "url": "https://www.adzuna.com/land/ad/6000390920?se=LLAcn_j98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=1D5E77D765FB7F8318A613D93A3345F751D978D2",
+        "score": 6,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: platform engineer",
+          "Devops",
+          "Platform"
+        ],
+        "level": "senior",
+        "salary_min": 97392.97,
+        "salary_max": 97392.97,
         "comp_disclosed": true
       },
       {
@@ -5290,7 +5309,7 @@
         "title": "Senior AI Engineer",
         "company": "Oscar Technology",
         "location": "US",
-        "url": "https://www.adzuna.com/land/ad/5998553595?se=_MTgTLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=8FEE6386D4E174D7BAD244384021FB90E98FA869",
+        "url": "https://www.adzuna.com/land/ad/5998553595?se=9j6Fofj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=8FEE6386D4E174D7BAD244384021FB90E98FA869",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5310,7 +5329,7 @@
         "title": "Chief Investment Officer (CIO)",
         "company": "Blue Castle Agency",
         "location": "Brandon, Hillsborough County, US",
-        "url": "https://www.adzuna.com/land/ad/5952573463?se=tMdNTbv98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=10D22624652A606F11E46F1C83292F91E0AA9BF5",
+        "url": "https://www.adzuna.com/land/ad/5952573463?se=InEXovj98RG4ZZLyTyzW8A&utm_medium=api&utm_source=4076fe36&v=10D22624652A606F11E46F1C83292F91E0AA9BF5",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5330,7 +5349,7 @@
         "title": "Senior/Lead Software Engineer AI Platform Engineering",
         "company": "Vinsari LLC",
         "location": "US",
-        "url": "https://www.adzuna.com/land/ad/6016376143?se=GETHTbv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=5B6F8A6279FEE632C5FDB00D1EB1895AC43AF92D",
+        "url": "https://www.adzuna.com/land/ad/6016376143?se=KBmvovj98RG1huv9FxMNRw&utm_medium=api&utm_source=4076fe36&v=5B6F8A6279FEE632C5FDB00D1EB1895AC43AF92D",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5349,7 +5368,7 @@
         "title": "Agentic AI Engineer / Architect",
         "company": "Software Guidance & Assistance",
         "location": "Northlake, DeKalb County, US",
-        "url": "https://www.adzuna.com/land/ad/5959726155?se=wmOiTrv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=91F1C2849A5F371CA94566E7EBB72A589D8567A9",
+        "url": "https://www.adzuna.com/land/ad/5959726155?se=Qljco_j98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=91F1C2849A5F371CA94566E7EBB72A589D8567A9",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5369,7 +5388,7 @@
         "title": "Senior Agentic AI Engineer",
         "company": "RTX Corporation",
         "location": "Boston, Suffolk County, US",
-        "url": "https://www.adzuna.com/land/ad/5970340748?se=wmOiTrv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=73FE7699FD5E1379D0AADE2298794889F4CF3D23",
+        "url": "https://www.adzuna.com/land/ad/5970340748?se=Qljco_j98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=73FE7699FD5E1379D0AADE2298794889F4CF3D23",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5388,7 +5407,7 @@
         "title": "Senior Agentic AI Engineer",
         "company": "RTX Corporation",
         "location": "Phoenix, Maricopa County, US",
-        "url": "https://www.adzuna.com/land/ad/5970333944?se=wmOiTrv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=78D2CB583098746D97784EB5393EC4353C0A5662",
+        "url": "https://www.adzuna.com/land/ad/5970333944?se=Qljco_j98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=78D2CB583098746D97784EB5393EC4353C0A5662",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5407,7 +5426,7 @@
         "title": "Senior Agentic AI Engineer",
         "company": "RTX Corporation",
         "location": "Sacramento, Sacramento County, US",
-        "url": "https://www.adzuna.com/land/ad/5970279103?se=wmOiTrv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=A5C392A301E25BD9CD9885E9234C9C097C57B8E3",
+        "url": "https://www.adzuna.com/land/ad/5970279103?se=Qljco_j98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=A5C392A301E25BD9CD9885E9234C9C097C57B8E3",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5426,7 +5445,7 @@
         "title": "Senior Agentic AI Engineer",
         "company": "RTX Corporation",
         "location": "Five Points, Wake County, US",
-        "url": "https://www.adzuna.com/land/ad/5970354938?se=wmOiTrv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=9D5E34AD70F3EE591AA6038C49C02B3F91F09DD9",
+        "url": "https://www.adzuna.com/land/ad/5970354938?se=Qljco_j98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=9D5E34AD70F3EE591AA6038C49C02B3F91F09DD9",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5445,7 +5464,7 @@
         "title": "Director, AI Engineer (Remote Eligible)",
         "company": "Discover Financial Services",
         "location": "Grand Central, Manhattan, US",
-        "url": "https://www.adzuna.com/land/ad/5948638591?se=hPYUULv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=237E0E73DF23FD4B2A55409569D7A5C8A598E141",
+        "url": "https://www.adzuna.com/land/ad/5948638591?se=osPhpfj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=237E0E73DF23FD4B2A55409569D7A5C8A598E141",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5464,7 +5483,7 @@
         "title": "Director, AI Engineer (Remote Eligible)",
         "company": "Discover Financial Services",
         "location": "Richmond, Richmond County, US",
-        "url": "https://www.adzuna.com/land/ad/5948659281?se=hPYUULv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=B2C4B857875FCB3D514607CD3A6817FAA572F490",
+        "url": "https://www.adzuna.com/land/ad/5948659281?se=osPhpfj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=B2C4B857875FCB3D514607CD3A6817FAA572F490",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5483,7 +5502,7 @@
         "title": "Director, AI Engineer (Remote Eligible)",
         "company": "Discover Financial Services",
         "location": "Hayes Valley, San Francisco, US",
-        "url": "https://www.adzuna.com/land/ad/5948635990?se=hPYUULv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=157C9C39884B2E028BF6336244F92507E4A2E830",
+        "url": "https://www.adzuna.com/land/ad/5948635990?se=osPhpfj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=157C9C39884B2E028BF6336244F92507E4A2E830",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5502,7 +5521,7 @@
         "title": "Director AI Engineering (Remote Eligible)",
         "company": "Discover Financial Services",
         "location": "Hayes Valley, San Francisco, US",
-        "url": "https://www.adzuna.com/land/ad/5948655948?se=hPYUULv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=1B1D6A3A880C9E2F92403413FC0F0B079243BB74",
+        "url": "https://www.adzuna.com/land/ad/5948655948?se=osPhpfj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=1B1D6A3A880C9E2F92403413FC0F0B079243BB74",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5521,7 +5540,7 @@
         "title": "Director AI Engineering (Remote Eligible)",
         "company": "Discover Financial Services",
         "location": "Grand Central, Manhattan, US",
-        "url": "https://www.adzuna.com/land/ad/5948658682?se=hPYUULv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=887C26CC0DE8FCF3B637517E3239006512261A46",
+        "url": "https://www.adzuna.com/land/ad/5948658682?se=osPhpfj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=887C26CC0DE8FCF3B637517E3239006512261A46",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5540,7 +5559,7 @@
         "title": "Director AI Engineering (Remote Eligible)",
         "company": "Discover Financial Services",
         "location": "Campbell, Santa Clara County, US",
-        "url": "https://www.adzuna.com/land/ad/5948635619?se=hPYUULv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=0D8B9BD760D9481B0729DFB76AD3CB828C6CDDA2",
+        "url": "https://www.adzuna.com/land/ad/5948635619?se=osPhpfj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=0D8B9BD760D9481B0729DFB76AD3CB828C6CDDA2",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5559,7 +5578,7 @@
         "title": "Director, AI Engineering (Remote - eligible)",
         "company": "Discover Financial Services",
         "location": "Pimmit, Fairfax County, US",
-        "url": "https://www.adzuna.com/land/ad/5948637571?se=hPYUULv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=7B3414229B865F5535C5B30BD2E79B8FCD8F0A76",
+        "url": "https://www.adzuna.com/land/ad/5948637571?se=osPhpfj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=7B3414229B865F5535C5B30BD2E79B8FCD8F0A76",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5578,7 +5597,7 @@
         "title": "Director, AI Engineering (Remote - eligible)",
         "company": "Discover Financial Services",
         "location": "Hayes Valley, San Francisco, US",
-        "url": "https://www.adzuna.com/land/ad/5948658785?se=hPYUULv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=0600BB4A09AA348D6A10F520250B1FE9D22E5B3A",
+        "url": "https://www.adzuna.com/land/ad/5948658785?se=osPhpfj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=0600BB4A09AA348D6A10F520250B1FE9D22E5B3A",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5597,7 +5616,7 @@
         "title": "Director, AI Engineering (Remote - eligible)",
         "company": "Discover Financial Services",
         "location": "Grand Central, Manhattan, US",
-        "url": "https://www.adzuna.com/land/ad/5948635931?se=hPYUULv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=42B93E811644CBDBFCF5A8F135C152DDD1D29235",
+        "url": "https://www.adzuna.com/land/ad/5948635931?se=osPhpfj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=42B93E811644CBDBFCF5A8F135C152DDD1D29235",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -5610,25 +5629,6 @@
         "level": "senior",
         "salary_min": 173035.1,
         "salary_max": 173035.1,
-        "comp_disclosed": true
-      },
-      {
-        "title": "Director, AI Engineering (Remote - eligible)",
-        "company": "Capital One",
-        "location": "Archer, Laramie County, US",
-        "url": "https://www.adzuna.com/land/ad/5923910231?se=hPYUULv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=A78066A86942CC97FA41BD406EB5806FC40DA82E",
-        "score": 6,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: ai engineer",
-          "RAG"
-        ],
-        "level": "senior",
-        "salary_min": 167643.72,
-        "salary_max": 167643.72,
         "comp_disclosed": true
       },
       {
@@ -5674,22 +5674,24 @@
         "comp_disclosed": true
       },
       {
-        "title": "Platform Engineering Manager",
-        "company": "Amtis professional Ltd",
+        "title": "DevOps Engineer",
+        "company": "TXP Technology x People",
         "location": "London, UK",
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/5993639382?se=-gIJUrv98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=6441CBAC3AF7093A29C35544A02EC23D464FFAE6",
+        "url": "https://www.adzuna.co.uk/jobs/land/ad/6009966757?se=yLX-p_j98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=63D40B0E5F741AE909098905356A62BE5C4C43AD",
         "score": 6,
         "grade": "D",
         "match": 35,
         "visa": false,
         "us_sponsor": false,
         "reasons": [
-          "Title match: platform engineer",
-          "Platform"
+          "Title match: devops",
+          "Devops",
+          "Automation",
+          "Level not stated"
         ],
-        "level": "senior",
-        "salary_min": 120000,
-        "salary_max": 130000,
+        "level": "unstated",
+        "salary_min": 110500,
+        "salary_max": 110500,
         "comp_disclosed": true
       },
       {
@@ -5892,6 +5894,27 @@
           "Platform"
         ],
         "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
+        "title": "DevOps Engineer (Remote)",
+        "company": "Outlier Ai",
+        "location": "Manaus, Amazonas, Brasil",
+        "url": "https://www.adzuna.com.br/details/6016441148?utm_medium=api&utm_source=4076fe36",
+        "score": 6,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: devops",
+          "Devops",
+          "LLM",
+          "Level not stated"
+        ],
+        "level": "unstated",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -6757,27 +6780,6 @@
         "comp_disclosed": false
       },
       {
-        "title": "Azure Platform Engineer",
-        "company": "Ncounter",
-        "location": "London, UK",
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/5980049540?se=-gIJUrv98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=3550D137E428C4513E0B6FE3FAABB99199F9333B",
-        "score": 5,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: platform engineer",
-          "Platform",
-          "Azure",
-          "Level not stated"
-        ],
-        "level": "unstated",
-        "salary_min": 156000,
-        "salary_max": 169000,
-        "comp_disclosed": true
-      },
-      {
         "title": "MLOps Engineer - AI Systems",
         "company": "Mercor",
         "location": "Berlin, Deutschland",
@@ -6996,20 +6998,58 @@
         "comp_disclosed": false
       },
       {
-        "title": "Principal DevOps Engineer",
-        "company": "Cision",
-        "location": "Brazil,  Mexico",
-        "url": "https://jobicy.com/jobs/169601-principal-devops-engineer-3",
+        "title": "Director, Sales Engineering",
+        "company": "Built Technologies",
+        "location": "USA",
+        "url": "https://jobicy.com/jobs/170370-director-sales-engineering-4",
         "score": 4,
         "grade": "D",
         "match": 35,
         "visa": false,
         "us_sponsor": false,
         "reasons": [
-          "Title match: devops",
-          "Devops"
+          "Title match: cto",
+          "Platform"
         ],
         "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
+        "title": "Senior Director, Solutions Engineering",
+        "company": "Domino Data Lab",
+        "location": "USA",
+        "url": "https://jobicy.com/jobs/170366-senior-director-solutions-engineering-3",
+        "score": 4,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: cto",
+          "Platform"
+        ],
+        "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
+        "title": "Applied AI Engineer",
+        "company": "Future PLC",
+        "location": "USA",
+        "url": "https://jobicy.com/jobs/156098-applied-ai-engineer-2",
+        "score": 4,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: ai engineer",
+          "Level not stated"
+        ],
+        "level": "unstated",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -7054,41 +7094,20 @@
         "comp_disclosed": false
       },
       {
-        "title": "Backend Engineer (Ruby), AI Engineering: AI Catalog",
-        "company": "GitLab",
-        "location": "UK",
-        "url": "https://jobicy.com/jobs/163519-backend-engineer-ruby-ai-engineering-ai-catalog",
+        "title": "Senior Infrastructure DevOps Engineer -100% Remote (Germany)",
+        "company": "Innocraft",
+        "location": "Frankfurt",
+        "url": "https://www.arbeitnow.com/jobs/companies/innocraft/senior-infrastructure-devops-engineer-100-remote-germany-frankfurt-370801",
         "score": 4,
         "grade": "D",
         "match": 35,
         "visa": false,
         "us_sponsor": false,
         "reasons": [
-          "Title match: ai engineer",
-          "Platform",
-          "Level not stated"
+          "Title match: devops",
+          "Devops"
         ],
-        "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-        "company": "Elevenlabs",
-        "location": "Europe,  USA",
-        "url": "https://jobicy.com/jobs/170131-full-stack-engineer-backend-leaning-platform-engineering-2",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: platform engineer",
-          "Platform",
-          "Level not stated"
-        ],
-        "level": "unstated",
+        "level": "senior",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -8584,49 +8603,10 @@
         "comp_disclosed": false
       },
       {
-        "title": "Solutions Architect - DevOps",
-        "company": "NVIDIA",
-        "location": "Australia, Remote",
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Australia-Remote/Solutions-Architect---DevOps_JR2015236",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: devops",
-          "Devops",
-          "Level not stated"
-        ],
-        "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Senior Solutions Architect, Cloud Infrastructure and DevOps - NVIS",
-        "company": "NVIDIA",
-        "location": "Japan, Remote",
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Japan-Remote/Senior-Solutions-Architect--Cloud-Infrastructure-and-DevOps---NVIS_JR1997336",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: devops",
-          "Devops"
-        ],
-        "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
         "title": "Power Platform Engineer",
         "company": "Peterson Technology Partners",
         "location": "US",
-        "url": "https://www.adzuna.com/land/ad/6008948458?se=EvMqS7v98RGciIjD5E_brA&utm_medium=api&utm_source=4076fe36&v=F23F750F0E42011806AD921B200205F9EC37E58E",
+        "url": "https://www.adzuna.com/land/ad/6008948458?se=LLAcn_j98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=F23F750F0E42011806AD921B200205F9EC37E58E",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -8646,7 +8626,7 @@
         "title": "Databricks Platform Engineer",
         "company": "SAIC",
         "location": "US",
-        "url": "https://www.adzuna.com/land/ad/6010739746?se=EvMqS7v98RGciIjD5E_brA&utm_medium=api&utm_source=4076fe36&v=4E71FC3E4D99BB4916BD49B49220B4645D5F25CE",
+        "url": "https://www.adzuna.com/land/ad/6010739746?se=LLAcn_j98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=4E71FC3E4D99BB4916BD49B49220B4645D5F25CE",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -8666,7 +8646,7 @@
         "title": "Machine Learning Engineer, Growth",
         "company": "Whatnot",
         "location": "Hayes Valley, San Francisco, US",
-        "url": "https://www.adzuna.com/land/ad/5948638234?se=PD40T7v98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=31C9F6A36E746EB79729FB10C6E5C015E8100447",
+        "url": "https://www.adzuna.com/land/ad/5948638234?se=kqDUpPj98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=31C9F6A36E746EB79729FB10C6E5C015E8100447",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -8686,7 +8666,7 @@
         "title": "Machine Learning Engineer, Discovery",
         "company": "Whatnot",
         "location": "Grand Central, Manhattan, US",
-        "url": "https://www.adzuna.com/land/ad/5948638063?se=PD40T7v98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=47BE5DF7C015FB199F1100B8E05EE29AE36E190C",
+        "url": "https://www.adzuna.com/land/ad/5948638063?se=kqDUpPj98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=47BE5DF7C015FB199F1100B8E05EE29AE36E190C",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -8700,26 +8680,6 @@
         "level": "unstated",
         "salary_min": 292518.38,
         "salary_max": 292518.38,
-        "comp_disclosed": true
-      },
-      {
-        "title": "Machine Learning Engineer, Applied Research",
-        "company": "Whatnot",
-        "location": "Grand Central, Manhattan, US",
-        "url": "https://www.adzuna.com/land/ad/5948635877?se=PD40T7v98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=943EE5287C1D2A3AE52CF6B3DD42361CA77C1F78",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: machine learning engineer",
-          "Platform",
-          "Level not stated"
-        ],
-        "level": "unstated",
-        "salary_min": 315184.5,
-        "salary_max": 315184.5,
         "comp_disclosed": true
       },
       {
@@ -8757,26 +8717,6 @@
         "level": "senior",
         "salary_min": 83803.6,
         "salary_max": 83803.6,
-        "comp_disclosed": true
-      },
-      {
-        "title": "AI Research Engineer",
-        "company": "Rise Technical Recruitment Limited",
-        "location": "London, UK",
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/6000141999?se=dKSDV7v98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=D3DC37159E488E41717330B988AFFC9626155098",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: ai research engineer",
-          "Agentic Ai",
-          "Level not stated"
-        ],
-        "level": "unstated",
-        "salary_min": 90000,
-        "salary_max": 120000,
         "comp_disclosed": true
       },
       {
@@ -9965,7 +9905,7 @@
         "title": "Site Reliability Engineer SRE and DevOps Specialist",
         "company": "Indra",
         "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5954144525?se=PFgpY7v98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=CC5C752EE023F7479034CDA63DFFD2EF04EA90EC",
+        "url": "https://www.adzuna.es/details/5954144525?utm_medium=api&utm_source=4076fe36",
         "score": 16,
         "grade": "A",
         "match": 80,
@@ -10228,7 +10168,7 @@
         "title": "DevOps Cloud Engineer (m/w/d)",
         "company": "Academic Work Germany GmbH Hamburg",
         "location": "Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/6008821420?se=QvU2WLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=E32CE8C42D74F40077FBC69E2EF77F8ED24D0C97",
+        "url": "https://www.adzuna.de/land/ad/6008821420?se=5EpAsPj98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=E32CE8C42D74F40077FBC69E2EF77F8ED24D0C97",
         "score": 13,
         "grade": "B",
         "match": 65,
@@ -10530,7 +10470,7 @@
         "title": "Site Reliability Engineer III",
         "company": "CME Technology Support Services Ltd",
         "location": "Belfast, Northern Ireland, UK",
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/5995719174?se=-uBTUbv98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=33890F50C73ABE8C19F34AAA8C6DF577F52FBE80",
+        "url": "https://www.adzuna.co.uk/jobs/land/ad/5995719174?se=XC5rp_j98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=33890F50C73ABE8C19F34AAA8C6DF577F52FBE80",
         "score": 12,
         "grade": "B",
         "match": 60,
@@ -10550,7 +10490,7 @@
         "title": "(Senior) SRE / DevOps Engineer: Infrastructure Transformation (m/w/d)",
         "company": "iVentureGroup GmbH",
         "location": "Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5989916615?se=QvU2WLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=7B95E19EE97DA05DA72A900B44646E657E9F555E",
+        "url": "https://www.adzuna.de/land/ad/5989916615?se=5EpAsPj98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=7B95E19EE97DA05DA72A900B44646E657E9F555E",
         "score": 12,
         "grade": "B",
         "match": 60,
@@ -10570,7 +10510,7 @@
         "title": "Platform Engineer / DevOps (m/w/d)",
         "company": "Medical AI Analytics and Information GmbH",
         "location": "Berlin, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5995842156?se=luugWLv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=2EC09583BD2CF572F6A3F019BAB7466650CA73B0",
+        "url": "https://www.adzuna.de/land/ad/5995842156?se=WFersPj98RG1huv9FxMNRw&utm_medium=api&utm_source=4076fe36&v=2EC09583BD2CF572F6A3F019BAB7466650CA73B0",
         "score": 12,
         "grade": "B",
         "match": 60,
@@ -10632,6 +10572,26 @@
         "company": "Tappz GmbH",
         "location": "Altstadt-Lehel, München, Deutschland",
         "url": "https://www.adzuna.de/details/5878185141?utm_medium=api&utm_source=4076fe36",
+        "score": 12,
+        "grade": "B",
+        "match": 60,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: ai agent",
+          "Ai Agent",
+          "Ai Agents"
+        ],
+        "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
+        "title": "Senior Fullstack Engineer (LLMs & AI Agents) - In 3 Minuten erfolgreich bewerben",
+        "company": "Tappz GmbH",
+        "location": "Deutschland",
+        "url": "https://www.adzuna.de/details/5941557743?utm_medium=api&utm_source=4076fe36",
         "score": 12,
         "grade": "B",
         "match": 60,
@@ -10836,7 +10796,7 @@
         "title": "Head of AI Engineering Guild",
         "company": "Pasiona",
         "location": "Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/5998039220?se=WMkcZbv98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=D3B68146E07704505EEC1FC1559A46CDA7F8F8DA",
+        "url": "https://www.adzuna.es/details/5998039220?utm_medium=api&utm_source=4076fe36",
         "score": 12,
         "grade": "B",
         "match": 60,
@@ -10876,7 +10836,7 @@
         "title": "Senior Agentic AI Engineer",
         "company": "Izertis",
         "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5954166457?se=agx8Zbv98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=C4032B9AA0789E072DF1E5B73E434EE50A4B84BF",
+        "url": "https://www.adzuna.es/details/5954166457?utm_medium=api&utm_source=4076fe36",
         "score": 12,
         "grade": "B",
         "match": 60,
@@ -10937,7 +10897,7 @@
         "title": "AI Platform Engineer (m/w/d) Azure, Cloud Infrastructure & DevOps",
         "company": "GGW Group GmbH",
         "location": "Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/6016311712?se=luugWLv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=0CA46FF1C1D9624370F001E54578EFB52F1E44FE",
+        "url": "https://www.adzuna.de/land/ad/6016311712?se=WFersPj98RG1huv9FxMNRw&utm_medium=api&utm_source=4076fe36&v=0CA46FF1C1D9624370F001E54578EFB52F1E44FE",
         "score": 11,
         "grade": "B",
         "match": 55,
@@ -10958,7 +10918,7 @@
         "title": "Azure Platform Engineer (all genders) in Hamburg",
         "company": "Instaffo GmbH",
         "location": "Hamburg-Altstadt, Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5833374649?se=luugWLv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=CF0ABC998E1D64B20FE6786A97FD0B488B31F82D",
+        "url": "https://www.adzuna.de/land/ad/5833374649?se=WFersPj98RG1huv9FxMNRw&utm_medium=api&utm_source=4076fe36&v=CF0ABC998E1D64B20FE6786A97FD0B488B31F82D",
         "score": 11,
         "grade": "B",
         "match": 55,
@@ -10979,7 +10939,7 @@
         "title": "Azure Platform Engineer (all genders) in Berlin",
         "company": "Instaffo GmbH",
         "location": "Mitte, Berlin, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5833374567?se=luugWLv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=0DB87B8940D74D01C9604CC66DCBF28C075C19B4",
+        "url": "https://www.adzuna.de/land/ad/5833374567?se=WFersPj98RG1huv9FxMNRw&utm_medium=api&utm_source=4076fe36&v=0DB87B8940D74D01C9604CC66DCBF28C075C19B4",
         "score": 11,
         "grade": "B",
         "match": 55,
@@ -11000,7 +10960,7 @@
         "title": "Data Platform Engineer (a*)",
         "company": "Hamburger Energienetze GmbH",
         "location": "Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5988183374?se=luugWLv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=F24E1CE2CABDB8BD1EF54392BA67790D87C188E6",
+        "url": "https://www.adzuna.de/land/ad/5988183374?se=WFersPj98RG1huv9FxMNRw&utm_medium=api&utm_source=4076fe36&v=F24E1CE2CABDB8BD1EF54392BA67790D87C188E6",
         "score": 11,
         "grade": "B",
         "match": 55,
@@ -11021,7 +10981,7 @@
         "title": "AI Platform Engineer (m/w/d) Azure, Cloud Infrastructure & DevOps",
         "company": "GGW Group GmbH",
         "location": "Deutschland",
-        "url": "https://www.adzuna.de/land/ad/6016159321?se=aD2_XLv98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=685017A8B92E9F2B939FB2BF74AB7B21101FE142",
+        "url": "https://www.adzuna.de/land/ad/6016159321?se=smYZtvj98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=685017A8B92E9F2B939FB2BF74AB7B21101FE142",
         "score": 11,
         "grade": "B",
         "match": 55,
@@ -11083,7 +11043,7 @@
         "title": "Cloud DevOps Engineer",
         "company": "Giesecke+Devrient",
         "location": "El Prat de Llobregat, Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/5954160230?se=FkymY7v98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=A29C53102F957BCB44AA23CE1E53C855E986211D",
+        "url": "https://www.adzuna.es/details/5954160230?utm_medium=api&utm_source=4076fe36",
         "score": 11,
         "grade": "B",
         "match": 55,
@@ -11101,42 +11061,21 @@
         "comp_disclosed": false
       },
       {
-        "title": "Senior Site Reliability Engineer - Code Security",
-        "company": "Sonarsource",
-        "location": "Geneva",
-        "url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/senior-site-reliability-engineer-code-security-geneva-459697",
+        "title": "Senior Python Engineer – AI Agents for B2B Sales",
+        "company": "enmit",
+        "location": "Berlin",
+        "url": "https://www.arbeitnow.com/jobs/companies/enmit/senior-python-engineer-ai-agents-for-b2b-sales-berlin-129334",
         "score": 10,
         "grade": "B",
         "match": 50,
         "visa": false,
         "us_sponsor": false,
         "reasons": [
-          "Title match: site reliability",
-          "Site Reliability",
-          "Reliability"
+          "Title match: ai agent",
+          "Python",
+          "Ai Agent"
         ],
         "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
-        "company": "Nebius",
-        "location": "Amsterdam",
-        "url": "https://www.arbeitnow.nl/jobs/companies/nebius/site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386",
-        "score": 10,
-        "grade": "B",
-        "match": 50,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: site reliability",
-          "Site Reliability",
-          "Reliability",
-          "Level not stated"
-        ],
-        "level": "unstated",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -11265,7 +11204,7 @@
         "title": "Senior Site Reliability Engineer - Selby Jennings",
         "company": "Selby Jennings",
         "location": "London, UK",
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/6016015263?se=-uBTUbv98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=4245321E534691640751D364E8E901A61B25267D",
+        "url": "https://www.adzuna.co.uk/jobs/land/ad/6016015263?se=XC5rp_j98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=4245321E534691640751D364E8E901A61B25267D",
         "score": 10,
         "grade": "B",
         "match": 50,
@@ -11306,7 +11245,7 @@
         "title": "Site Reliability Engineer (m/w/d)",
         "company": "digimondo GmbH",
         "location": "Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/6002345879?se=2CHUV7v98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=CCE8610013DA2C761D7325F2950BF1E3FA8878FE",
+        "url": "https://www.adzuna.de/land/ad/6002345879?se=muW9r_j98RG4ZZLyTyzW8A&utm_medium=api&utm_source=4076fe36&v=CCE8610013DA2C761D7325F2950BF1E3FA8878FE",
         "score": 10,
         "grade": "B",
         "match": 50,
@@ -11317,7 +11256,7 @@
           "Differentiator: Iot",
           "Site Reliability",
           "Level not stated",
-          "Posted in 5 locations"
+          "Posted in 6 locations"
         ],
         "level": "unstated",
         "salary_min": null,
@@ -11492,10 +11431,30 @@
         "comp_disclosed": false
       },
       {
+        "title": "Senior Site Reliability Engineer (m/w/d)",
+        "company": "Impower GmbH",
+        "location": "Altstadt-Lehel, München, Deutschland",
+        "url": "https://www.adzuna.de/details/6016158342?utm_medium=api&utm_source=4076fe36",
+        "score": 10,
+        "grade": "B",
+        "match": 50,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: site reliability",
+          "Site Reliability",
+          "Reliability"
+        ],
+        "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
         "title": "(Senior) DevOps Engineer (m/w/d)",
         "company": "iVentureGroup GmbH",
         "location": "Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5989916612?se=QvU2WLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=41F9CA6B474D1108DE0B00DD53EEC3F7C2FB1703",
+        "url": "https://www.adzuna.de/land/ad/5989916612?se=5EpAsPj98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=41F9CA6B474D1108DE0B00DD53EEC3F7C2FB1703",
         "score": 10,
         "grade": "B",
         "match": 50,
@@ -11515,7 +11474,7 @@
         "title": "(Senior) Infrastructure Engineer / DevOps Engineer - Infrastructure Automation (m/w/d)",
         "company": "iVentureGroup GmbH",
         "location": "Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5991863200?se=QvU2WLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=CE57262F33447763C56B805D631195DCDCDD3561",
+        "url": "https://www.adzuna.de/land/ad/5991863200?se=5EpAsPj98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=CE57262F33447763C56B805D631195DCDCDD3561",
         "score": 10,
         "grade": "B",
         "match": 50,
@@ -11535,7 +11494,7 @@
         "title": "Senior Agentic AI Engineer (all genders)",
         "company": "adesso SE",
         "location": "Berlin, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5992715656?se=0u__Wbv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=195C165DC6A345826AADCAFAC5712DDE409731B6",
+        "url": "https://www.adzuna.de/land/ad/5992715656?se=JjFcsvj98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=195C165DC6A345826AADCAFAC5712DDE409731B6",
         "score": 10,
         "grade": "B",
         "match": 50,
@@ -11716,7 +11675,7 @@
         "title": "Lead Site Reliability Engineer",
         "company": "Gartner",
         "location": "Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/5970490180?se=PFgpY7v98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=4B0AD4519BEBF566B6BD17B118DD743776C8A3A0",
+        "url": "https://www.adzuna.es/details/5970490180?utm_medium=api&utm_source=4076fe36",
         "score": 10,
         "grade": "B",
         "match": 50,
@@ -11797,7 +11756,7 @@
         "title": "DevOps Platform Engineer",
         "company": "Accenture España",
         "location": "Sevilla, España",
-        "url": "https://www.adzuna.es/land/ad/5954153486?se=AFslZLv98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=C55D2493FE205DFAE17F53B567083545A03AF1B8",
+        "url": "https://www.adzuna.es/details/5954153486?utm_medium=api&utm_source=4076fe36",
         "score": 10,
         "grade": "B",
         "match": 50,
@@ -11875,10 +11834,32 @@
         "comp_disclosed": false
       },
       {
+        "title": "Site Reliability Engineer (m/w/d)",
+        "company": "ADM Hamburg AG, Werk Hamburg",
+        "location": "Wilhelmsburg, Hamburg, Deutschland",
+        "url": "https://www.adzuna.de/details/6016672149?utm_medium=api&utm_source=4076fe36",
+        "score": 9,
+        "grade": "C",
+        "match": 45,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: site reliability",
+          "Site Reliability",
+          "Reliability",
+          "Level not stated",
+          "Posted in 5 locations"
+        ],
+        "level": "unstated",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
         "title": "Cloud Platform Engineer – Azure Local, Backup & Automation (w/m/d)",
         "company": "BEW Berliner Energie und Wärme GmbH",
         "location": "Berlin, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/6004469278?se=luugWLv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=88C1756BEB7DCB6177340BCF80C66CF7EE37AFA5",
+        "url": "https://www.adzuna.de/land/ad/6004469278?se=WFersPj98RG1huv9FxMNRw&utm_medium=api&utm_source=4076fe36&v=88C1756BEB7DCB6177340BCF80C66CF7EE37AFA5",
         "score": 9,
         "grade": "C",
         "match": 45,
@@ -11973,27 +11954,6 @@
           "Python"
         ],
         "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Agentic AI Software Engineer",
-        "company": "Machine Learning Reply",
-        "location": "Munich, Bayern, Germany",
-        "url": "https://www.arbeitnow.com/jobs/companies/machine-learning-reply/agentic-ai-software-engineer-munich-309568",
-        "score": 8,
-        "grade": "C",
-        "match": 40,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: agentic ai",
-          "Agentic Ai",
-          "LLM",
-          "Level not stated"
-        ],
-        "level": "unstated",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -12143,7 +12103,7 @@
         "title": "Principal Site Reliability Engineer",
         "company": "Ocho",
         "location": "Belfast, Northern Ireland, UK",
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/5980210500?se=-uBTUbv98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=8546CE59457DA957162591D1C7B22AE164931F66",
+        "url": "https://www.adzuna.co.uk/jobs/land/ad/5980210500?se=XC5rp_j98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=8546CE59457DA957162591D1C7B22AE164931F66",
         "score": 8,
         "grade": "C",
         "match": 40,
@@ -12183,7 +12143,7 @@
         "title": "Site Reliability Engineer - VMware & Cloud",
         "company": "Brainlab",
         "location": "München, München (Kreis), Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5992846788?se=2CHUV7v98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=9E3890873BE55414A31F0761A47B4CDA2E46D31D",
+        "url": "https://www.adzuna.de/land/ad/5992846788?se=muW9r_j98RG4ZZLyTyzW8A&utm_medium=api&utm_source=4076fe36&v=9E3890873BE55414A31F0761A47B4CDA2E46D31D",
         "score": 8,
         "grade": "C",
         "match": 40,
@@ -12201,10 +12161,10 @@
         "comp_disclosed": false
       },
       {
-        "title": "Site Reliability Engineer (m/w/d)",
-        "company": "ADM Hamburg AG, Werk Hamburg",
-        "location": "Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/6010707773?se=2CHUV7v98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=EF6A2F0B8ECC7F443271BB7622445B19F9881E63",
+        "title": "Site Reliability Engineer",
+        "company": "PlayStation",
+        "location": "Berlin, Deutschland",
+        "url": "https://www.adzuna.de/details/5707576461?utm_medium=api&utm_source=4076fe36",
         "score": 8,
         "grade": "C",
         "match": 40,
@@ -12214,8 +12174,7 @@
           "Title match: site reliability",
           "Site Reliability",
           "Reliability",
-          "Level not stated",
-          "Posted in 5 locations"
+          "Level not stated"
         ],
         "level": "unstated",
         "salary_min": null,
@@ -12223,10 +12182,10 @@
         "comp_disclosed": false
       },
       {
-        "title": "Site Reliability Engineer",
-        "company": "PlayStation",
-        "location": "Berlin, Deutschland",
-        "url": "https://www.adzuna.de/details/5707576461?utm_medium=api&utm_source=4076fe36",
+        "title": "Site Reliability Engineer - VMware & Cloud",
+        "company": "Brainlab",
+        "location": "Altstadt-Lehel, München, Deutschland",
+        "url": "https://www.adzuna.de/details/6016664036?utm_medium=api&utm_source=4076fe36",
         "score": 8,
         "grade": "C",
         "match": 40,
@@ -12352,7 +12311,7 @@
         "title": "(Senior) DevOps Engineer Kubernetes (m/w/d)",
         "company": "plusserver gmbh",
         "location": "Porz, Köln, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5989926591?se=QvU2WLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=084F448163FB8C56F7146BCA434FC79678E61F8B",
+        "url": "https://www.adzuna.de/land/ad/5989926591?se=5EpAsPj98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=084F448163FB8C56F7146BCA434FC79678E61F8B",
         "score": 8,
         "grade": "C",
         "match": 40,
@@ -12372,7 +12331,7 @@
         "title": "Platform Engineer (m/w/d) – Schwerpunkt Platform Enablement & Developer Experience",
         "company": "HanseMerkur Versicherungsgruppe",
         "location": "Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5993277155?se=luugWLv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=B298F29A5AC944FBA364B51A62F3822E365432DC",
+        "url": "https://www.adzuna.de/land/ad/5993277155?se=WFersPj98RG1huv9FxMNRw&utm_medium=api&utm_source=4076fe36&v=B298F29A5AC944FBA364B51A62F3822E365432DC",
         "score": 8,
         "grade": "C",
         "match": 40,
@@ -12494,7 +12453,7 @@
         "title": "Production/Site Reliability Engineering Division - London / Amsterdam- Leading Global Market Maker",
         "company": "eFinancialCareers",
         "location": "Nederland",
-        "url": "https://www.adzuna.nl/land/ad/6016300259?se=im_OXbv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=14F15F3843026FA8D4BA105915493F5B8611CF38",
+        "url": "https://www.adzuna.nl/land/ad/6016300259?se=5uW0t_j98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=14F15F3843026FA8D4BA105915493F5B8611CF38",
         "score": 8,
         "grade": "C",
         "match": 40,
@@ -12680,7 +12639,7 @@
         "title": "Ingeniero/a de Sistemas Agénticos (AI Agent Engineer – Python)",
         "company": "Babel",
         "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5973072165?se=7vFhZrv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=3D79324FD1D68BE3563A41300222366F27D687E2",
+        "url": "https://www.adzuna.es/details/5973919935?utm_medium=api&utm_source=4076fe36",
         "score": 8,
         "grade": "C",
         "match": 40,
@@ -12690,27 +12649,6 @@
           "Title match: ai agent",
           "Python",
           "Ai Agent",
-          "Level not stated"
-        ],
-        "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Santander AI Lab - Frontier Agentic AI Engineer",
-        "company": "Santander",
-        "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5954152585?se=sFu9Zrv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=80000BE52B408CC977F2476F72E6333429C24D1D",
-        "score": 8,
-        "grade": "C",
-        "match": 40,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: ai engineer",
-          "Agentic Ai",
-          "RAG",
           "Level not stated"
         ],
         "level": "unstated",
@@ -12740,10 +12678,31 @@
         "comp_disclosed": false
       },
       {
+        "title": "Santander AI Lab - Frontier Agentic AI Engineer",
+        "company": "Santander",
+        "location": "Madrid, España",
+        "url": "https://www.adzuna.es/details/5954152585?utm_medium=api&utm_source=4076fe36",
+        "score": 8,
+        "grade": "C",
+        "match": 40,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: ai engineer",
+          "Agentic Ai",
+          "RAG",
+          "Level not stated"
+        ],
+        "level": "unstated",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
         "title": "Principal Cloud Engineer - Agentic AI Platform",
         "company": "Boehringer Ingelheim España",
         "location": "Sant Cugat del Vallès, Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/5994770174?se=sFu9Zrv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=A46AEC189FFBE3694640FC03A0BB3DABB07DB1F1",
+        "url": "https://www.adzuna.es/details/5994770174?utm_medium=api&utm_source=4076fe36",
         "score": 8,
         "grade": "C",
         "match": 40,
@@ -12884,9 +12843,9 @@
       },
       {
         "title": "Platform Engineer",
-        "company": "Holaluz",
-        "location": "Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/5954160295?se=AFslZLv98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=C6740F5BC32F9C2C318753E782ACD7CBFDFB9D88",
+        "company": "Holaluz-Clidom",
+        "location": "Barcelona, Cataluña, España",
+        "url": "https://www.adzuna.es/details/6015657992?utm_medium=api&utm_source=4076fe36",
         "score": 7,
         "grade": "C",
         "match": 35,
@@ -12905,9 +12864,9 @@
       },
       {
         "title": "Platform Engineer",
-        "company": "Holaluz-Clidom",
-        "location": "Barcelona, Cataluña, España",
-        "url": "https://www.adzuna.es/details/6015657992?utm_medium=api&utm_source=4076fe36",
+        "company": "Holaluz",
+        "location": "Barcelona, España",
+        "url": "https://www.adzuna.es/details/5954160295?utm_medium=api&utm_source=4076fe36",
         "score": 7,
         "grade": "C",
         "match": 35,
@@ -12949,7 +12908,7 @@
         "title": "Consultor/a Senior - AI Agentic Engineer (Madrid, ES, 28046)",
         "company": "KPMG España",
         "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5954152991?se=sFu9Zrv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=35FD0F73BFFD5E6BAE68A354D5DC15F14FB5304C",
+        "url": "https://www.adzuna.es/details/5954152991?utm_medium=api&utm_source=4076fe36",
         "score": 7,
         "grade": "C",
         "match": 35,
@@ -13112,7 +13071,7 @@
         "title": "Senior DevOps Engineer (m/w/d)",
         "company": "EOS Deutscher Inkasso-Dienst",
         "location": "Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/6014133052?se=QvU2WLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=2E0910CFBF5F3AF12A08364F8EA511198D10100A",
+        "url": "https://www.adzuna.de/land/ad/6014133052?se=5EpAsPj98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=2E0910CFBF5F3AF12A08364F8EA511198D10100A",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -13132,7 +13091,7 @@
         "title": "Expert DevOps Engineer (m/w/d)",
         "company": "bonprix Handelsgesellschaft mbH",
         "location": "Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/6012440694?se=QvU2WLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=B0EB4452010BF8E29733CC0DFE655C560F695084",
+        "url": "https://www.adzuna.de/land/ad/6012440694?se=5EpAsPj98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=B0EB4452010BF8E29733CC0DFE655C560F695084",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -13153,7 +13112,7 @@
         "title": "Senior DevOps Engineer (m/w/d)",
         "company": "Paychex Europe Germany GmbH",
         "location": "Rostock, Mecklenburg-Vorpommern, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5965639311?se=QvU2WLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=A6F92E4B47833DACF8E3866128F0BC4E1E049A05",
+        "url": "https://www.adzuna.de/land/ad/5965639311?se=5EpAsPj98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=A6F92E4B47833DACF8E3866128F0BC4E1E049A05",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -13173,7 +13132,7 @@
         "title": "Senior DevOps Engineer - Kubernetes (m/w/d)",
         "company": "dtms GmbH",
         "location": "Berlin, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/6016202499?se=QvU2WLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=C67FBE713F79E48EC1301DEC85280F9A872005AD",
+        "url": "https://www.adzuna.de/land/ad/6016202499?se=5EpAsPj98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=C67FBE713F79E48EC1301DEC85280F9A872005AD",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -13193,7 +13152,7 @@
         "title": "Senior DevOps Engineer - Cloud / Kubernetes (m/w/d)",
         "company": "PROTOS TECHNOLOGIE GmbH",
         "location": "Berlin, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5990010945?se=QvU2WLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=AD8F00A8758721BF91CB0A3E7E343A249A538EE5",
+        "url": "https://www.adzuna.de/land/ad/5990010945?se=5EpAsPj98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=AD8F00A8758721BF91CB0A3E7E343A249A538EE5",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -13213,7 +13172,7 @@
         "title": "DevOps Engineer (m/w/d)",
         "company": "Amadeus Fire AG",
         "location": "Borgfelde, Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/6011253295?se=QvU2WLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=3909795994542D2B5E3E73AE5AF067594C26486E",
+        "url": "https://www.adzuna.de/land/ad/6011253295?se=5EpAsPj98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=3909795994542D2B5E3E73AE5AF067594C26486E",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -13234,7 +13193,7 @@
         "title": "Senior Platform Engineer – Betrieb & Sicherheit (m/w/d)",
         "company": "PPI AG",
         "location": "Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5993593005?se=luugWLv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=395F454FE4BEF61197A63256F911375C67511238",
+        "url": "https://www.adzuna.de/land/ad/5993593005?se=WFersPj98RG1huv9FxMNRw&utm_medium=api&utm_source=4076fe36&v=395F454FE4BEF61197A63256F911375C67511238",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -13251,10 +13210,31 @@
         "comp_disclosed": false
       },
       {
+        "title": "Platform Engineer (w/m/d)",
+        "company": "50Hertz Transmission GmbH",
+        "location": "Berlin, Deutschland",
+        "url": "https://www.adzuna.de/land/ad/6011562427?se=WFersPj98RG1huv9FxMNRw&utm_medium=api&utm_source=4076fe36&v=9770ED3AF8971E72B61DA2E596C7423B54D4DDBD",
+        "score": 6,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: platform engineer",
+          "Platform",
+          "RAG",
+          "Level not stated"
+        ],
+        "level": "unstated",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
         "title": "Senior Platform Engineer (m/w/d)",
         "company": "BIOTRONIK Corporate Services SE",
         "location": "Berlin, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5988941792?se=luugWLv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=4343C0FA8DF6812B9A67B5FFDA3BDE94A7471B81",
+        "url": "https://www.adzuna.de/land/ad/5988941792?se=WFersPj98RG1huv9FxMNRw&utm_medium=api&utm_source=4076fe36&v=4343C0FA8DF6812B9A67B5FFDA3BDE94A7471B81",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -13274,7 +13254,7 @@
         "title": "Senior KI Platform Engineer (m/w/d)",
         "company": "DZ HYP",
         "location": "Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5957478933?se=luugWLv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=6C445EC49D73E576538B023D3E71D173B4DBEED5",
+        "url": "https://www.adzuna.de/land/ad/5957478933?se=WFersPj98RG1huv9FxMNRw&utm_medium=api&utm_source=4076fe36&v=6C445EC49D73E576538B023D3E71D173B4DBEED5",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -13700,27 +13680,6 @@
         "comp_disclosed": false
       },
       {
-        "title": "DevSecOps & Platform Engineer",
-        "company": "Paradigma Digital",
-        "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5954156568?se=AFslZLv98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=FC4F31AA8C7A4C2E97E41E480A96C578846681C0",
-        "score": 6,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: platform engineer",
-          "Platform",
-          "Ci/Cd",
-          "Level not stated"
-        ],
-        "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
         "title": "Sr. Platform Engineer",
         "company": "Sanoma Learning",
         "location": "Madrid, España",
@@ -13744,7 +13703,7 @@
         "title": "Edge Platform Engineer",
         "company": "Roche España",
         "location": "Sant Cugat del Vallès, Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/5978609786?se=AFslZLv98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=FC39BC9388526DF9652A4DE81956308ED4D1E4EA",
+        "url": "https://www.adzuna.es/details/5978609786?utm_medium=api&utm_source=4076fe36",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -13762,10 +13721,10 @@
         "comp_disclosed": false
       },
       {
-        "title": "AI Platform Engineer",
-        "company": "Sanofi España",
-        "location": "Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/5989769106?se=AFslZLv98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=EE1F906B3389C08D8CA828E65D8F1E09221705CA",
+        "title": "DevSecOps & Platform Engineer",
+        "company": "Paradigma Digital",
+        "location": "Madrid, España",
+        "url": "https://www.adzuna.es/details/5954156568?utm_medium=api&utm_source=4076fe36",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -13774,6 +13733,7 @@
         "reasons": [
           "Title match: platform engineer",
           "Platform",
+          "Ci/Cd",
           "Level not stated"
         ],
         "level": "unstated",
@@ -13782,10 +13742,10 @@
         "comp_disclosed": false
       },
       {
-        "title": "OpenShift Platform Engineer",
-        "company": "Boehringer Ingelheim España",
+        "title": "AI Platform Engineer",
+        "company": "Sanofi España",
         "location": "Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/5981902532?se=AFslZLv98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=ED634505D7B74911FABCDED8BEED9F5965719679",
+        "url": "https://www.adzuna.es/details/5989769106?utm_medium=api&utm_source=4076fe36",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -13794,7 +13754,6 @@
         "reasons": [
           "Title match: platform engineer",
           "Platform",
-          "Kubernetes",
           "Level not stated"
         ],
         "level": "unstated",
@@ -13836,6 +13795,27 @@
         "reasons": [
           "Title match: platform engineer",
           "Platform",
+          "Level not stated"
+        ],
+        "level": "unstated",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
+        "title": "OpenShift Platform Engineer",
+        "company": "Boehringer Ingelheim España",
+        "location": "Barcelona, España",
+        "url": "https://www.adzuna.es/details/5981902532?utm_medium=api&utm_source=4076fe36",
+        "score": 6,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: platform engineer",
+          "Platform",
+          "Kubernetes",
           "Level not stated"
         ],
         "level": "unstated",
@@ -13925,7 +13905,7 @@
         "title": "GCP Senior AI Engineer",
         "company": "Bip Italia",
         "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/6009896034?se=agx8Zbv98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=74FCFDF07B8D4158A867729E023F36E2414F1FB3",
+        "url": "https://www.adzuna.es/details/6009896034?utm_medium=api&utm_source=4076fe36",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -13985,7 +13965,7 @@
         "title": "Senior AI & Automation Engineer",
         "company": "Bip Italia",
         "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5988244521?se=agx8Zbv98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=2CDE4891D2A58AB62FD24EC4BEAAC0818D070F6E",
+        "url": "https://www.adzuna.es/details/5988244521?utm_medium=api&utm_source=4076fe36",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -14005,7 +13985,7 @@
         "title": "AI Strategy & Governance Manager (Advisor to CIO)",
         "company": "Bip Italia",
         "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5988244449?se=KKPWZbv98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=34BC64F3C8BC2A6F38E2DFCCDD9D87B5DAAE84E3",
+        "url": "https://www.adzuna.es/details/5988244449?utm_medium=api&utm_source=4076fe36",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -14065,7 +14045,7 @@
         "title": "AI Engineer",
         "company": "Paradigma Digital",
         "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5954148094?se=7vFhZrv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=40F5CFF519BCA44452ADEDE25D58FC18FBAB4262",
+        "url": "https://www.adzuna.es/details/5954148094?utm_medium=api&utm_source=4076fe36",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -14106,7 +14086,7 @@
         "title": "Lead AI Engineer (Agentic AI)",
         "company": "GFT España",
         "location": "Alcobendas, Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5954149340?se=sFu9Zrv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=F7CC78C396D49D9C3937E7F30BE699DF8BD8E3D5",
+        "url": "https://www.adzuna.es/details/5954149340?utm_medium=api&utm_source=4076fe36",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -14125,7 +14105,7 @@
         "title": "Director / AI Architecture / Generative & Agentic AI",
         "company": "Accenture España",
         "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5954170101?se=sFu9Zrv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=DFDA3F57367EE588555C7BC68ECCE8499918E31B",
+        "url": "https://www.adzuna.es/details/5954170101?utm_medium=api&utm_source=4076fe36",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -14305,7 +14285,7 @@
         "title": "Azure Platform Engineer (a*)",
         "company": "Hamburger Energienetze GmbH",
         "location": "Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5943561422?se=luugWLv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=2997C16DFCB533012B70364C246315CB6193C8F9",
+        "url": "https://www.adzuna.de/land/ad/5943561422?se=WFersPj98RG1huv9FxMNRw&utm_medium=api&utm_source=4076fe36&v=2997C16DFCB533012B70364C246315CB6193C8F9",
         "score": 5,
         "grade": "D",
         "match": 35,
@@ -14592,7 +14572,7 @@
         "title": "Machine Learning Engineer (MLOps & AI Integration)",
         "company": "Airbus",
         "location": "Albacete, España",
-        "url": "https://www.adzuna.es/land/ad/5955775327?se=aA9-Z7v98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=3CA2DF68101B2D77A1F4B3D91CF675AE17B887F8",
+        "url": "https://www.adzuna.es/details/5955775327?utm_medium=api&utm_source=4076fe36",
         "score": 5,
         "grade": "D",
         "match": 35,
@@ -14670,41 +14650,20 @@
         "comp_disclosed": false
       },
       {
-        "title": "AI Engineer – Generative AI & LLM (m/w/d)",
-        "company": "Collaboration Betters The World GmbH",
-        "location": "Berlin",
-        "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/ai-engineer-generative-ai-llm-berlin-499354",
+        "title": "Senior Infrastructure DevOps Engineer -100% Remote (Germany)",
+        "company": "Innocraft",
+        "location": "Frankfurt",
+        "url": "https://www.arbeitnow.com/jobs/companies/innocraft/senior-infrastructure-devops-engineer-100-remote-germany-frankfurt-370801",
         "score": 4,
         "grade": "D",
         "match": 35,
         "visa": false,
         "us_sponsor": false,
         "reasons": [
-          "Title match: ai engineer",
-          "LLM",
-          "Level not stated"
+          "Title match: devops",
+          "Devops"
         ],
-        "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "AI Engineer – Generative AI & LLM (m/w/d)",
-        "company": "Collaboration Betters The World GmbH",
-        "location": "Munich",
-        "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/ai-engineer-generative-ai-llm-munich-181142",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: ai engineer",
-          "LLM",
-          "Level not stated"
-        ],
-        "level": "unstated",
+        "level": "senior",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -14714,25 +14673,6 @@
         "company": "mirakllabs",
         "location": "Paris",
         "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/lead-ai-engineer-paris-288742",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: ai engineer",
-          "Platform"
-        ],
-        "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Senior AI Engineer (AI Enablement)",
-        "company": "Kpler",
-        "location": "Paris",
-        "url": "https://www.arbeitnow.fr/jobs/companies/kpler/senior-ai-engineer-ai-enablement-paris-174170",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -14759,44 +14699,6 @@
         "us_sponsor": false,
         "reasons": [
           "Title match: engineering manager",
-          "Platform"
-        ],
-        "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Engineering Manager - Code Security",
-        "company": "Sonarsource",
-        "location": "Geneva",
-        "url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/engineering-manager-code-security-geneva-445078",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: engineering manager",
-          "Platform"
-        ],
-        "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Senior AI Engineer",
-        "company": "Tebi",
-        "location": "Amsterdam",
-        "url": "https://www.arbeitnow.nl/jobs/companies/tebi/senior-ai-engineer-amsterdam-471625",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: ai engineer",
           "Platform"
         ],
         "level": "senior",
@@ -15111,25 +15013,6 @@
         "comp_disclosed": false
       },
       {
-        "title": "Senior DevOps Engineer",
-        "company": "NVIDIA",
-        "location": "Switzerland, Zurich",
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Senior-DevOps-Engineer_JR2024256",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: devops",
-          "Devops"
-        ],
-        "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
         "title": "Senior Software Engineer (Agentic AI and Machine Learning)",
         "company": "Salesforce",
         "location": "Netherlands - Amsterdam",
@@ -15230,7 +15113,7 @@
         "title": "DevOps Engineer",
         "company": "Ocho",
         "location": "Belfast, Northern Ireland, UK",
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/5986660405?se=DmuhUbv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=ADDB3EB67C7B16971EC540D7AEBAAA733D5EFB67",
+        "url": "https://www.adzuna.co.uk/jobs/details/5986660405?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -15250,7 +15133,7 @@
         "title": "Machine Learning Engineering Manager",
         "company": "MCS Group",
         "location": "Belfast, Northern Ireland, UK",
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/6010079732?se=nCQtVrv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=EA287C20BD7F25B78C7BF3D89AE427BF8ED318DB",
+        "url": "https://www.adzuna.co.uk/jobs/land/ad/6010079732?se=wMmNrfj98RG4ZZLyTyzW8A&utm_medium=api&utm_source=4076fe36&v=EA287C20BD7F25B78C7BF3D89AE427BF8ED318DB",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -15268,7 +15151,7 @@
         "title": "Senior DevOps Engineer (alle Menschen)",
         "company": "THE BRETTINGHAMS GmbH",
         "location": "Berlin, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/6014652082?se=QvU2WLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=53A7369541B95C41968D3D63D70F7B3115CA9224",
+        "url": "https://www.adzuna.de/land/ad/6014652082?se=5EpAsPj98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=53A7369541B95C41968D3D63D70F7B3115CA9224",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -15287,7 +15170,7 @@
         "title": "(Senior) DevOps Engineer (m/w/d)",
         "company": "EDEKABANK AG",
         "location": "Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/6011787609?se=QvU2WLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=F565303D2F6BE87AF7FB0854D0EA9179F3C977A5",
+        "url": "https://www.adzuna.de/land/ad/6011787609?se=5EpAsPj98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=F565303D2F6BE87AF7FB0854D0EA9179F3C977A5",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -15306,7 +15189,7 @@
         "title": "DevOps Engineer (uvGE) – Smart Border Lösungen",
         "company": "Bundesdruckerei-Gruppe",
         "location": "Berlin, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/6016202691?se=QvU2WLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=253CAC4C4C30999CCF8E286961791D4233911329",
+        "url": "https://www.adzuna.de/land/ad/6016202691?se=5EpAsPj98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=253CAC4C4C30999CCF8E286961791D4233911329",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -15326,7 +15209,7 @@
         "title": "Operations / DevOps Engineer GIS (m/w/d)",
         "company": "PMP Projektmanagement GmbH",
         "location": "Berlin, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/6002876348?se=QvU2WLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=CF6B348D40B91EB212D1CA47EDB2634451C1667E",
+        "url": "https://www.adzuna.de/land/ad/6002876348?se=5EpAsPj98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=CF6B348D40B91EB212D1CA47EDB2634451C1667E",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -15346,7 +15229,7 @@
         "title": "Lead IT Specialist/DevOps Engineer Infrastructure – Mobile Ticketing (w/m/d/o)",
         "company": "eos.uptrade GmbH",
         "location": "Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/6008748958?se=QvU2WLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=BC1CD18CB8AFA11677243F6FE1434E70BBCF1677",
+        "url": "https://www.adzuna.de/land/ad/6008748958?se=5EpAsPj98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=BC1CD18CB8AFA11677243F6FE1434E70BBCF1677",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -15357,26 +15240,6 @@
           "Devops"
         ],
         "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Platform Engineer (w/m/d)",
-        "company": "50Hertz Transmission GmbH",
-        "location": "Berlin, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/5970445904?se=luugWLv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=D2DB2183273E091677F67A646456B8786BD983C3",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: platform engineer",
-          "Platform",
-          "Level not stated"
-        ],
-        "level": "unstated",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -15438,6 +15301,25 @@
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
+      },
+      {
+        "title": "CTO / Founding Engineer",
+        "company": "workidentity GmbH",
+        "location": "Hamburg, Deutschland",
+        "url": "https://www.adzuna.de/details/6010309767?utm_medium=api&utm_source=4076fe36",
+        "score": 4,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: cto",
+          "Differentiator: Identity"
+        ],
+        "level": "senior",
+        "salary_min": 100000,
+        "salary_max": 120000,
+        "comp_disclosed": true
       },
       {
         "title": "Chief Technology Officer (CTO)",
@@ -15535,25 +15417,6 @@
         "comp_disclosed": false
       },
       {
-        "title": "Senior AI Engineer – Agentic Engineering (m/w/d)",
-        "company": "Funk - Internationaler Versicherungsmakler und Risk Consultant",
-        "location": "Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/land/ad/6003627352?se=0u__Wbv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=A1A8471AAE322F18EF47A66F08FC3D65BD1D414A",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: ai engineer",
-          "RAG"
-        ],
-        "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
         "title": "Senior Graph AI Engineer (m/w/d)",
         "company": "Reply Group",
         "location": "Berlin, Deutschland",
@@ -15611,25 +15474,6 @@
         "comp_disclosed": false
       },
       {
-        "title": "Senior AI Engineer – Agentic Engineering (m/w/d)",
-        "company": "Funk - Internationaler Versicherungsmakler und Risk Consultant",
-        "location": "Hamburg-Altstadt, Hamburg, Deutschland",
-        "url": "https://www.adzuna.de/details/6015166532?utm_medium=api&utm_source=4076fe36",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: ai engineer",
-          "RAG"
-        ],
-        "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
         "title": "LLM Agent Engineer - Production",
         "company": "Mercor",
         "location": "Berlin, Deutschland",
@@ -15641,6 +15485,26 @@
         "us_sponsor": false,
         "reasons": [
           "Title match: agent engineer",
+          "LLM",
+          "Level not stated"
+        ],
+        "level": "unstated",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
+        "title": "AI Engineer – LLM Systems (m/f/d)",
+        "company": "BIT Capital GmbH",
+        "location": "Mitte, Berlin, Deutschland",
+        "url": "https://www.adzuna.de/details/6016148351?utm_medium=api&utm_source=4076fe36",
+        "score": 4,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: ai engineer",
           "LLM",
           "Level not stated"
         ],
@@ -16351,26 +16215,6 @@
       },
       {
         "title": "DevOps Engineer",
-        "company": "Sopra Steria España",
-        "location": "Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/5954153129?se=FkymY7v98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=74D017A650B335DC9FC5D50CCF466234A7CA9136",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: devops",
-          "Devops",
-          "Level not stated"
-        ],
-        "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "DevOps Engineer",
         "company": "Corinex Communications",
         "location": "L'Eliana, Valencia, España",
         "url": "https://www.adzuna.es/details/5972390205?utm_medium=api&utm_source=4076fe36",
@@ -16410,50 +16254,30 @@
         "comp_disclosed": false
       },
       {
-        "title": "Devops Engineer",
-        "company": "Alten España",
-        "location": "Sant Just Desvern, Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/6001411854?se=FkymY7v98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=90DA72DF21C0267FB5CF743E1A43C2A49010C56D",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: devops",
-          "Devops",
-          "Level not stated"
-        ],
-        "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Devops Engineer",
-        "company": "Alten España",
-        "location": "Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/6001411851?se=FkymY7v98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=C65E6A0C94053EBABCA4186AC4A2109772CAEF21",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: devops",
-          "Devops",
-          "Level not stated"
-        ],
-        "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
         "title": "DevOps engineer",
         "company": "Skydance",
         "location": "Madrid, España",
         "url": "https://www.adzuna.es/details/5676175690?utm_medium=api&utm_source=4076fe36",
+        "score": 4,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: devops",
+          "Devops",
+          "Level not stated"
+        ],
+        "level": "unstated",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
+        "title": "DevOps Engineer",
+        "company": "Sopra Steria España",
+        "location": "Barcelona, España",
+        "url": "https://www.adzuna.es/details/5954153129?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -16530,10 +16354,10 @@
         "comp_disclosed": false
       },
       {
-        "title": "DevOps Engineer",
-        "company": "Devoteam",
-        "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5954158365?se=FkymY7v98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=384D45B7D043E1CBD5D48E00E97034B6B22DAC86",
+        "title": "Devops Engineer",
+        "company": "Alten España",
+        "location": "Barcelona, España",
+        "url": "https://www.adzuna.es/details/6001411851?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -16550,10 +16374,10 @@
         "comp_disclosed": false
       },
       {
-        "title": "DevOps Engineer",
-        "company": "Grupo GMV",
-        "location": "Tres Cantos, Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/6011345553?se=FkymY7v98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=E2A20704356ED0497AF31DEE62E33A3BB3380AC7",
+        "title": "Devops Engineer",
+        "company": "Alten España",
+        "location": "Sant Just Desvern, Barcelona, España",
+        "url": "https://www.adzuna.es/details/6001411854?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -16630,10 +16454,10 @@
         "comp_disclosed": false
       },
       {
-        "title": "Openshift DevOps Engineer",
-        "company": "Consultia IT",
-        "location": "Madrid, España",
-        "url": "https://www.adzuna.es/details/5889839538?utm_medium=api&utm_source=4076fe36",
+        "title": "DevOps Engineer",
+        "company": "Grupo GMV",
+        "location": "Tres Cantos, Madrid, España",
+        "url": "https://www.adzuna.es/details/6011345553?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -16650,10 +16474,10 @@
         "comp_disclosed": false
       },
       {
-        "title": "SENIOR DEVOPS ENGINEER",
-        "company": "Indra",
+        "title": "DevOps Engineer",
+        "company": "Devoteam",
         "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5954149600?se=FkymY7v98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=052C149AE83B5B8CA0808F0F665FBDF8279D18C0",
+        "url": "https://www.adzuna.es/details/5954158365?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -16661,9 +16485,30 @@
         "us_sponsor": false,
         "reasons": [
           "Title match: devops",
-          "Devops"
+          "Devops",
+          "Level not stated"
         ],
-        "level": "senior",
+        "level": "unstated",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
+        "title": "Openshift DevOps Engineer",
+        "company": "Consultia IT",
+        "location": "Madrid, España",
+        "url": "https://www.adzuna.es/details/5889839538?utm_medium=api&utm_source=4076fe36",
+        "score": 4,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: devops",
+          "Devops",
+          "Level not stated"
+        ],
+        "level": "unstated",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -16703,6 +16548,25 @@
           "Level not stated"
         ],
         "level": "unstated",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
+        "title": "SENIOR DEVOPS ENGINEER",
+        "company": "Indra",
+        "location": "Madrid, España",
+        "url": "https://www.adzuna.es/details/5954149600?utm_medium=api&utm_source=4076fe36",
+        "score": 4,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: devops",
+          "Devops"
+        ],
+        "level": "senior",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -16748,10 +16612,29 @@
         "comp_disclosed": false
       },
       {
+        "title": "Senior Platform Engineer",
+        "company": "Scopely España",
+        "location": "Barcelona, España",
+        "url": "https://www.adzuna.es/details/5986448698?utm_medium=api&utm_source=4076fe36",
+        "score": 4,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: platform engineer",
+          "Platform"
+        ],
+        "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
         "title": "Data & Platform Engineer",
         "company": "Boehringer Ingelheim España",
         "location": "Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/5974308747?se=AFslZLv98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=C569D00AA01333705220391D2F280834A2945868",
+        "url": "https://www.adzuna.es/details/5974308747?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -16763,63 +16646,6 @@
           "Level not stated"
         ],
         "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Senior Platform Engineer",
-        "company": "Scopely España",
-        "location": "Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/5986448698?se=AFslZLv98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=F4AC0276275A7DE44FA54835D66DD9414E390CEC",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: platform engineer",
-          "Platform"
-        ],
-        "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Senior Platform Engineer",
-        "company": "Seedtag",
-        "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5969208373?se=AFslZLv98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=627704DBB22B1E3A54E130CCA5022D97699A6485",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: platform engineer",
-          "Platform"
-        ],
-        "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Senior Platform Engineer",
-        "company": "Seedtag",
-        "location": "Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/5969208374?se=AFslZLv98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=46EFA00FF0492268620E0AA3C3C7CCF93D8D47E0",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: platform engineer",
-          "Platform"
-        ],
-        "level": "senior",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -16905,6 +16731,44 @@
         "comp_disclosed": false
       },
       {
+        "title": "Senior Platform Engineer",
+        "company": "Seedtag",
+        "location": "Barcelona, España",
+        "url": "https://www.adzuna.es/details/5969208374?utm_medium=api&utm_source=4076fe36",
+        "score": 4,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: platform engineer",
+          "Platform"
+        ],
+        "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
+        "title": "Senior Platform Engineer",
+        "company": "Seedtag",
+        "location": "Madrid, España",
+        "url": "https://www.adzuna.es/details/5969208373?utm_medium=api&utm_source=4076fe36",
+        "score": 4,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: platform engineer",
+          "Platform"
+        ],
+        "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
         "title": "Platform Engineer (Fintech)",
         "company": "Merlin Digital Partner",
         "location": "Barcelona, España",
@@ -16967,7 +16831,7 @@
         "title": "Agentic Platform Engineer",
         "company": "Adevinta España",
         "location": "Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/5954155108?se=AFslZLv98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=CBF98E38E19FEAB8D968F782A68BB2FEC82D14FA",
+        "url": "https://www.adzuna.es/details/5954155108?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -17007,7 +16871,7 @@
         "title": "Senior Platform Engineer – (Hybrid)",
         "company": "eDreams",
         "location": "Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/6001412594?se=AFslZLv98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=CFFD30F0AD465439CACD7F6A86B1E32D9371117A",
+        "url": "https://www.adzuna.es/details/6001412594?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -17038,25 +16902,6 @@
           "Level not stated"
         ],
         "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Senior Platform Engineer- (Hybrid)",
-        "company": "eDreams ODIGEO",
-        "location": "España",
-        "url": "https://www.adzuna.es/details/5816882023?utm_medium=api&utm_source=4076fe36",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: platform engineer",
-          "Platform"
-        ],
-        "level": "senior",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -17140,7 +16985,7 @@
         "title": "Coke plant, sinter plant, blast furnace or steel shop maintenance expert for CTO ArcelorMittal Flat Europe team (324420)",
         "company": "ArcelorMittal",
         "location": "Sagunto/Sagunt, Valencia, España",
-        "url": "https://www.adzuna.es/land/ad/5954155998?se=kBO5ZLv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=EAB5170DA85F713EB003F31E74D5B5111B132B52",
+        "url": "https://www.adzuna.es/details/5954155998?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -17159,7 +17004,7 @@
         "title": "Coke plant, sinter plant, blast furnace or steel shop maintenance expert for CTO ArcelorMittal Flat Europe team (324420)",
         "company": "ArcelorMittal",
         "location": "Avilés, Asturias, España",
-        "url": "https://www.adzuna.es/land/ad/5954155980?se=kBO5ZLv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=626DC30DE4220AC030CA317CDCAD6FECD6AB8AAF",
+        "url": "https://www.adzuna.es/details/5954155980?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -17178,7 +17023,7 @@
         "title": "Head of AI Governance & Compliance",
         "company": "Roche España",
         "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5998039408?se=WMkcZbv98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=C3D933B4D05688AD46D1659C0E659D7D0904CD5A",
+        "url": "https://www.adzuna.es/details/5998039408?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -17235,7 +17080,7 @@
         "title": "Senior AI Engineer",
         "company": "ING",
         "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5964737306?se=agx8Zbv98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=6D13B366709BC163F09A7D837B0D04FD53BF2439",
+        "url": "https://www.adzuna.es/details/5964737306?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -17254,7 +17099,7 @@
         "title": "Senior AI Engineer / AI Architect",
         "company": "Bip Italia",
         "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5988244528?se=agx8Zbv98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=3334DD2F9C5FBD2CA0DFA76120FA91A82C693FD4",
+        "url": "https://www.adzuna.es/details/5988244528?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -17289,10 +17134,10 @@
         "comp_disclosed": false
       },
       {
-        "title": "Senior Data & AI Engineer",
-        "company": "Publicis Groupe España",
-        "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/6005242602?se=agx8Zbv98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=5401AA3E6C653AFDCC9A1C23694467B6658A76D5",
+        "title": "Senior Confidential AI Engineer",
+        "company": "Openchip And Software Technologies SL",
+        "location": "Esplugues de Llobregat, Barcelona, España",
+        "url": "https://www.adzuna.es/details/5930694308?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -17308,10 +17153,10 @@
         "comp_disclosed": false
       },
       {
-        "title": "Senior Confidential AI Engineer",
-        "company": "Openchip And Software Technologies SL",
-        "location": "Esplugues de Llobregat, Barcelona, España",
-        "url": "https://www.adzuna.es/details/5930694308?utm_medium=api&utm_source=4076fe36",
+        "title": "Senior Data & AI Engineer",
+        "company": "Publicis Groupe España",
+        "location": "Madrid, España",
+        "url": "https://www.adzuna.es/details/6005242602?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -17368,8 +17213,8 @@
       {
         "title": "Agentic AI, Data Engineer COA Accelerator",
         "company": "IQVIA",
-        "location": "Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/5998037423?se=sFu9Zrv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=1F9EA2B618C9231E21D53EF35094C6875BE2F3DB",
+        "location": "Madrid, España",
+        "url": "https://www.adzuna.es/details/5970490751?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -17378,8 +17223,27 @@
         "reasons": [
           "Title match: agentic ai",
           "Agentic Ai",
-          "Level not stated",
-          "Posted in 5 locations"
+          "Level not stated"
+        ],
+        "level": "unstated",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
+        "title": "Agentic AI, Data Engineer COA Accelerator",
+        "company": "IQVIA",
+        "location": "Barcelona, España",
+        "url": "https://www.adzuna.es/details/5971227677?utm_medium=api&utm_source=4076fe36",
+        "score": 4,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: agentic ai",
+          "Agentic Ai",
+          "Level not stated"
         ],
         "level": "unstated",
         "salary_min": null,
@@ -17390,7 +17254,7 @@
         "title": "Lead AI Engineer (Agentic Systems)",
         "company": "Roche España",
         "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5974308751?se=sFu9Zrv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=BB8834BA70E63576E5AE5F5EB078A1BF18E4E581",
+        "url": "https://www.adzuna.es/details/5974308751?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -17409,7 +17273,7 @@
         "title": "Forward Deployed Engineer — Cloud & Agentic AI",
         "company": "DXC Technology España",
         "location": "Madrid, España",
-        "url": "https://www.adzuna.es/land/ad/5954160591?se=sFu9Zrv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=6B1466CECB0CF5E4476D6E2E01C70B6A024CDAAF",
+        "url": "https://www.adzuna.es/details/5954160591?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -17626,7 +17490,7 @@
         "title": "Lead AI Engineer - AI Factory",
         "company": "Barcelona Supercomputing Center",
         "location": "Barcelona, España",
-        "url": "https://www.adzuna.es/land/ad/6006869099?se=LnLwZ7v98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=EC436EC8FD9BDE7EA3552E6DB0F2C48ACE9F06D2",
+        "url": "https://www.adzuna.es/details/6006869099?utm_medium=api&utm_source=4076fe36",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -18312,7 +18176,7 @@
         "title": "Remote-Site Reliability Engineer",
         "company": "Cherokee Federal",
         "location": "US",
-        "url": "https://www.adzuna.com/land/ad/5981138350?se=WuSISrv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=D3DF043AC3A8FC5FC06EF1B656795BE85933F0C4",
+        "url": "https://www.adzuna.com/land/ad/5981138350?se=5BR0nvj98RG4ZZLyTyzW8A&utm_medium=api&utm_source=4076fe36&v=D3DF043AC3A8FC5FC06EF1B656795BE85933F0C4",
         "score": 14,
         "grade": "A",
         "match": 70,
@@ -18456,7 +18320,7 @@
         "title": "Site Reliability Engineer (SRE)",
         "company": "Capgemini America, Inc.",
         "location": "Massachusetts, US",
-        "url": "https://www.adzuna.com/land/ad/5938003560?se=WuSISrv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=1CE36667F07AFD0FE117B673503658434749AC91",
+        "url": "https://www.adzuna.com/land/ad/5938003560?se=5BR0nvj98RG4ZZLyTyzW8A&utm_medium=api&utm_source=4076fe36&v=1CE36667F07AFD0FE117B673503658434749AC91",
         "score": 12,
         "grade": "B",
         "match": 60,
@@ -18558,7 +18422,7 @@
         "title": "Platform Engineer",
         "company": "CFS",
         "location": "Schiller Park, Cook County, US",
-        "url": "https://www.adzuna.com/details/6001965067?utm_medium=api&utm_source=4076fe36",
+        "url": "https://www.adzuna.com/land/ad/6001965067?se=LLAcn_j98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=63877510269E8EC1650E7E020C88277A686374E0",
         "score": 10,
         "grade": "B",
         "match": 50,
@@ -18737,27 +18601,6 @@
         "comp_disclosed": false
       },
       {
-        "title": "Prompt Engineer",
-        "company": "Monest",
-        "location": "Brazil",
-        "url": "https://himalayas.app/companies/monest/jobs/prompt-engineer?utm_source=api",
-        "score": 8,
-        "grade": "C",
-        "match": 40,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: prompt engineer",
-          "Differentiator: Sso",
-          "LLM",
-          "Level not stated"
-        ],
-        "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
         "title": "Applied AI Engineer, API Platform, Digital Natives",
         "company": "OpenAI",
         "location": "San Francisco",
@@ -18774,6 +18617,25 @@
           "Level not stated"
         ],
         "level": "unstated",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
+        "title": "Staff ML/AI Platform Engineer",
+        "company": "BetterHelp",
+        "location": "USA",
+        "url": "https://jobicy.com/jobs/163642-staff-ml-ai-platform-engineer",
+        "score": 6,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: platform engineer",
+          "Platform"
+        ],
+        "level": "senior",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -18836,27 +18698,6 @@
           "Platform"
         ],
         "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "AI Engineer",
-        "company": "Ent",
-        "location": "Canada,  USA",
-        "url": "https://jobicy.com/jobs/170186-ai-engineer-8",
-        "score": 6,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: ai engineer",
-          "Platform",
-          "Incident",
-          "Level not stated"
-        ],
-        "level": "unstated",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -19468,7 +19309,7 @@
         "title": "Platform Engineer",
         "company": "Swoon Group",
         "location": "Schiller Park, Cook County, US",
-        "url": "https://www.adzuna.com/land/ad/5953614976?se=EvMqS7v98RGciIjD5E_brA&utm_medium=api&utm_source=4076fe36&v=633552A12508A23095DCA46D2C5B5A3D6823AE0F",
+        "url": "https://www.adzuna.com/land/ad/5953614976?se=LLAcn_j98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=633552A12508A23095DCA46D2C5B5A3D6823AE0F",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -19489,7 +19330,7 @@
         "title": "Engineering Manager, SRE",
         "company": "NRG Energy, Inc.",
         "location": "Cedar Pass, Utah County, US",
-        "url": "https://www.adzuna.com/land/ad/5996021767?se=HiSES7v98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=0A066A96AD62E754B65C462D2E499BF27FC2F0F1",
+        "url": "https://www.adzuna.com/land/ad/5996021767?se=kkhzn_j98RGnXsKDd3zf8A&utm_medium=api&utm_source=4076fe36&v=0A066A96AD62E754B65C462D2E499BF27FC2F0F1",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -19527,7 +19368,7 @@
         "title": "Senior AI Engineer",
         "company": "Raas Infotek LLC",
         "location": "Iowa City, Johnson County, US",
-        "url": "https://www.adzuna.com/land/ad/6009982612?se=_MTgTLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=7DA746FB617E58E0880E84DF042DEB9A4E78E96D",
+        "url": "https://www.adzuna.com/land/ad/6009982612?se=9j6Fofj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=7DA746FB617E58E0880E84DF042DEB9A4E78E96D",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -19547,7 +19388,7 @@
         "title": "Senior AI Engineer",
         "company": "Oscar Technology",
         "location": "US",
-        "url": "https://www.adzuna.com/land/ad/5998553595?se=_MTgTLv98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=8FEE6386D4E174D7BAD244384021FB90E98FA869",
+        "url": "https://www.adzuna.com/land/ad/5998553595?se=9j6Fofj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=8FEE6386D4E174D7BAD244384021FB90E98FA869",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -19567,7 +19408,7 @@
         "title": "Senior/Lead Software Engineer AI Platform Engineering",
         "company": "Vinsari LLC",
         "location": "US",
-        "url": "https://www.adzuna.com/land/ad/6016376143?se=GETHTbv98RGyMagwGNGV9w&utm_medium=api&utm_source=4076fe36&v=5B6F8A6279FEE632C5FDB00D1EB1895AC43AF92D",
+        "url": "https://www.adzuna.com/land/ad/6016376143?se=KBmvovj98RG1huv9FxMNRw&utm_medium=api&utm_source=4076fe36&v=5B6F8A6279FEE632C5FDB00D1EB1895AC43AF92D",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -19586,7 +19427,7 @@
         "title": "Senior Agentic AI Engineer",
         "company": "RTX Corporation",
         "location": "Boston, Suffolk County, US",
-        "url": "https://www.adzuna.com/land/ad/5970340748?se=wmOiTrv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=73FE7699FD5E1379D0AADE2298794889F4CF3D23",
+        "url": "https://www.adzuna.com/land/ad/5970340748?se=Qljco_j98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=73FE7699FD5E1379D0AADE2298794889F4CF3D23",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -19605,7 +19446,7 @@
         "title": "Senior Agentic AI Engineer",
         "company": "RTX Corporation",
         "location": "Phoenix, Maricopa County, US",
-        "url": "https://www.adzuna.com/land/ad/5970333944?se=wmOiTrv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=78D2CB583098746D97784EB5393EC4353C0A5662",
+        "url": "https://www.adzuna.com/land/ad/5970333944?se=Qljco_j98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=78D2CB583098746D97784EB5393EC4353C0A5662",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -19624,7 +19465,7 @@
         "title": "Senior Agentic AI Engineer",
         "company": "RTX Corporation",
         "location": "Sacramento, Sacramento County, US",
-        "url": "https://www.adzuna.com/land/ad/5970279103?se=wmOiTrv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=A5C392A301E25BD9CD9885E9234C9C097C57B8E3",
+        "url": "https://www.adzuna.com/land/ad/5970279103?se=Qljco_j98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=A5C392A301E25BD9CD9885E9234C9C097C57B8E3",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -19643,7 +19484,7 @@
         "title": "Senior Agentic AI Engineer",
         "company": "RTX Corporation",
         "location": "Five Points, Wake County, US",
-        "url": "https://www.adzuna.com/land/ad/5970354938?se=wmOiTrv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=9D5E34AD70F3EE591AA6038C49C02B3F91F09DD9",
+        "url": "https://www.adzuna.com/land/ad/5970354938?se=Qljco_j98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=9D5E34AD70F3EE591AA6038C49C02B3F91F09DD9",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -19662,7 +19503,7 @@
         "title": "Staff, AI Platform Engineer",
         "company": "Vivint",
         "location": "Cedar Pass, Utah County, US",
-        "url": "https://www.adzuna.com/land/ad/5870499012?se=3ICcT7v98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=B80F49AB21344725DAD3F8DF9B89592DBFBA64D3",
+        "url": "https://www.adzuna.com/land/ad/5870499012?se=5rtLpfj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=B80F49AB21344725DAD3F8DF9B89592DBFBA64D3",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -19681,7 +19522,7 @@
         "title": "Director, AI Engineer (Remote Eligible)",
         "company": "Discover Financial Services",
         "location": "Hayes Valley, San Francisco, US",
-        "url": "https://www.adzuna.com/land/ad/5948635990?se=hPYUULv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=157C9C39884B2E028BF6336244F92507E4A2E830",
+        "url": "https://www.adzuna.com/land/ad/5948635990?se=osPhpfj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=157C9C39884B2E028BF6336244F92507E4A2E830",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -19700,7 +19541,7 @@
         "title": "Director AI Engineering (Remote Eligible)",
         "company": "Discover Financial Services",
         "location": "Hayes Valley, San Francisco, US",
-        "url": "https://www.adzuna.com/land/ad/5948655948?se=hPYUULv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=1B1D6A3A880C9E2F92403413FC0F0B079243BB74",
+        "url": "https://www.adzuna.com/land/ad/5948655948?se=osPhpfj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=1B1D6A3A880C9E2F92403413FC0F0B079243BB74",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -19719,7 +19560,7 @@
         "title": "Director, AI Engineering (Remote - eligible)",
         "company": "Discover Financial Services",
         "location": "Hayes Valley, San Francisco, US",
-        "url": "https://www.adzuna.com/land/ad/5948658785?se=hPYUULv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=0600BB4A09AA348D6A10F520250B1FE9D22E5B3A",
+        "url": "https://www.adzuna.com/land/ad/5948658785?se=osPhpfj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=0600BB4A09AA348D6A10F520250B1FE9D22E5B3A",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -19753,25 +19594,6 @@
         "level": "unstated",
         "salary_min": 115000,
         "salary_max": 165000,
-        "comp_disclosed": true
-      },
-      {
-        "title": "Platform Engineering Manager",
-        "company": "Amtis professional Ltd",
-        "location": "London, UK",
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/5993639382?se=-gIJUrv98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=6441CBAC3AF7093A29C35544A02EC23D464FFAE6",
-        "score": 6,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: platform engineer",
-          "Platform"
-        ],
-        "level": "senior",
-        "salary_min": 120000,
-        "salary_max": 130000,
         "comp_disclosed": true
       },
       {
@@ -20274,6 +20096,63 @@
         "comp_disclosed": false
       },
       {
+        "title": "Director, Sales Engineering",
+        "company": "Built Technologies",
+        "location": "USA",
+        "url": "https://jobicy.com/jobs/170370-director-sales-engineering-4",
+        "score": 4,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: cto",
+          "Platform"
+        ],
+        "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
+        "title": "Senior Director, Solutions Engineering",
+        "company": "Domino Data Lab",
+        "location": "USA",
+        "url": "https://jobicy.com/jobs/170366-senior-director-solutions-engineering-3",
+        "score": 4,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: cto",
+          "Platform"
+        ],
+        "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
+        "title": "Applied AI Engineer",
+        "company": "Future PLC",
+        "location": "USA",
+        "url": "https://jobicy.com/jobs/156098-applied-ai-engineer-2",
+        "score": 4,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: ai engineer",
+          "Level not stated"
+        ],
+        "level": "unstated",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
         "title": "SDET, Agentic AI (Desktop Apps)",
         "company": "Deepgram",
         "location": "USA",
@@ -20308,26 +20187,6 @@
           "Automation"
         ],
         "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-        "company": "Elevenlabs",
-        "location": "Europe,  USA",
-        "url": "https://jobicy.com/jobs/170131-full-stack-engineer-backend-leaning-platform-engineering-2",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: platform engineer",
-          "Platform",
-          "Level not stated"
-        ],
-        "level": "unstated",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -20909,7 +20768,7 @@
         "title": "Machine Learning Engineer, Growth",
         "company": "Whatnot",
         "location": "Hayes Valley, San Francisco, US",
-        "url": "https://www.adzuna.com/land/ad/5948638234?se=PD40T7v98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=31C9F6A36E746EB79729FB10C6E5C015E8100447",
+        "url": "https://www.adzuna.com/land/ad/5948638234?se=kqDUpPj98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=31C9F6A36E746EB79729FB10C6E5C015E8100447",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -21764,26 +21623,6 @@
         "comp_disclosed": false
       },
       {
-        "title": "Senior Machine Learning Engineer",
-        "company": "Blanc Labs",
-        "location": "Colombia",
-        "url": "https://himalayas.app/companies/blanc-labs/jobs/senior-machine-learning-engineer-4841476643?utm_source=api",
-        "score": 30,
-        "grade": "A",
-        "match": 99,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: machine learning engineer",
-          "Differentiator: Sso",
-          "Reliability"
-        ],
-        "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
         "title": "38880 - DevOps/SRE Engineer",
         "company": "Valce Talent Solutions",
         "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
@@ -22518,6 +22357,26 @@
         "comp_disclosed": false
       },
       {
+        "title": "Technical Engineering Manager - Cloud/Dev Ops, Remote: Colombia - Costa Rica , F",
+        "company": "Gorilla Logic",
+        "location": "Colombia, Costa Rica",
+        "url": "https://himalayas.app/companies/gorilla-logic/jobs/technical-engineering-manager-cloud-dev-ops-remote-colombia-costa-rica-f?utm_source=api",
+        "score": 19,
+        "grade": "A",
+        "match": 95,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: engineering manager",
+          "Site Reliability",
+          "Reliability"
+        ],
+        "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
         "title": "Technical Engineering Manager - SD, Remote: Colombia - Costa Rica, Fulltime",
         "company": "Gorilla Logic",
         "location": "Colombia, Costa Rica",
@@ -22989,27 +22848,6 @@
           "Reliability"
         ],
         "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Snr. Site Reliability Engineer (Remote in Brazil)",
-        "company": "KnowBe4, Inc.",
-        "location": "Brazil",
-        "url": "https://jobicy.com/jobs/163409-snr-site-reliability-engineer-remote-in-brazil",
-        "score": 14,
-        "grade": "A",
-        "match": 70,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: site reliability",
-          "Site Reliability",
-          "Reliability",
-          "Level not stated"
-        ],
-        "level": "unstated",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -23534,6 +23372,27 @@
         "comp_disclosed": true
       },
       {
+        "title": "Mid-level DevOps Engineer - Brazil",
+        "company": "AlphaSights",
+        "location": "Brazil",
+        "url": "https://himalayas.app/companies/alphasights/jobs/mid-level-devops-engineer-brazil?utm_source=api",
+        "score": 12,
+        "grade": "B",
+        "match": 60,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: devops",
+          "SRE",
+          "Devops",
+          "Level not stated"
+        ],
+        "level": "unstated",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
         "title": "Chief Technology Officer (CTO) iGaming Crypto - Estonia or Remote",
         "company": "Recruiter4you",
         "location": "Armenia, Austria, Bulgaria, Estonia, Finland, Latvia, Malta, Peru, Portugal, Serbia, South Africa, Spain",
@@ -23694,6 +23553,26 @@
           "Level not stated"
         ],
         "level": "unstated",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
+        "title": "Senior Cloud Engineer",
+        "company": "External",
+        "location": "Guadalajara, Jalisco, México",
+        "url": "https://www.adzuna.com.mx/details/5978632157?utm_medium=api&utm_source=4076fe36",
+        "score": 12,
+        "grade": "B",
+        "match": 60,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: cloud engineer",
+          "Reliability",
+          "Platform"
+        ],
+        "level": "senior",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -24068,7 +23947,7 @@
         "title": "Lead Site Reliability Engineer",
         "company": "Capital One",
         "location": "Cuauhtémoc, Ciudad de México",
-        "url": "https://www.adzuna.com.mx/land/ad/6014805351?se=oOmcaLv98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=1C898725DB22CA936A3D30F82437687DE362D6DD",
+        "url": "https://www.adzuna.com.mx/land/ad/6014805351?se=WOFNxfj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=1C898725DB22CA936A3D30F82437687DE362D6DD",
         "score": 10,
         "grade": "B",
         "match": 50,
@@ -25144,27 +25023,6 @@
         "comp_disclosed": false
       },
       {
-        "title": "Prompt Engineer",
-        "company": "Monest",
-        "location": "Brazil",
-        "url": "https://himalayas.app/companies/monest/jobs/prompt-engineer?utm_source=api",
-        "score": 8,
-        "grade": "C",
-        "match": 40,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: prompt engineer",
-          "Differentiator: Sso",
-          "LLM",
-          "Level not stated"
-        ],
-        "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
         "title": "Senior Site Reliability Engineer",
         "company": "Intuition Machines, Inc.",
         "location": "México",
@@ -25713,6 +25571,26 @@
         "comp_disclosed": false
       },
       {
+        "title": "Director of AI",
+        "company": "Advantage HQ",
+        "location": "Brasil",
+        "url": "https://www.adzuna.com.br/details/6016009404?utm_medium=api&utm_source=4076fe36",
+        "score": 8,
+        "grade": "C",
+        "match": 40,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: director of ai",
+          "Platform",
+          "RAG"
+        ],
+        "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
         "title": "Senior AI Agent Engineer",
         "company": "Bingu",
         "location": "Brasil",
@@ -26035,47 +25913,6 @@
         "comp_disclosed": false
       },
       {
-        "title": "Infrastructure Engineer (Brazil)",
-        "company": "Articul8",
-        "location": "Brazil",
-        "url": "https://jobicy.com/jobs/151020-infrastructure-engineer-brazil",
-        "score": 6,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: infrastructure engineer",
-          "Platform",
-          "LLM",
-          "Level not stated"
-        ],
-        "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "IT Project Manager, CTO's Operating Partner",
-        "company": "Power Digital Marketing",
-        "location": "Brazil",
-        "url": "https://himalayas.app/companies/power-digital-marketing/jobs/it-project-manager-cto-s-operating-partner-3425010766?utm_source=api",
-        "score": 6,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: cto",
-          "Differentiator: Identity",
-          "RAG"
-        ],
-        "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
         "title": "IT Project Manager, CTO's Operating Partner",
         "company": "Power Digital Marketing",
         "location": "Mexico",
@@ -26116,10 +25953,30 @@
         "comp_disclosed": false
       },
       {
+        "title": "IT Project Manager, CTO's Operating Partner",
+        "company": "Power Digital Marketing",
+        "location": "Brazil",
+        "url": "https://himalayas.app/companies/power-digital-marketing/jobs/it-project-manager-cto-s-operating-partner-3425010766?utm_source=api",
+        "score": 6,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: cto",
+          "Differentiator: Identity",
+          "RAG"
+        ],
+        "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
         "title": "Agentic AI Engineer Lead",
         "company": "Carrier",
         "location": "Uptown, Marion County, US",
-        "url": "https://www.adzuna.com/land/ad/5899566252?se=wmOiTrv98RGbGtG1DTeVbA&utm_medium=api&utm_source=4076fe36&v=17124767B241628E36D9D7A273831DCDDE7151BA",
+        "url": "https://www.adzuna.com/land/ad/5899566252?se=Qljco_j98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=17124767B241628E36D9D7A273831DCDDE7151BA",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -26138,7 +25995,7 @@
         "title": "AI Platform Engineer",
         "company": "STAND 8",
         "location": "Cherry Hills, Arapahoe County, US",
-        "url": "https://www.adzuna.com/land/ad/6008699066?se=3ICcT7v98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=2D20511C5DE0155EAF3EF9613F2EB60297AA3AC5",
+        "url": "https://www.adzuna.com/land/ad/6008699066?se=5rtLpfj98RG366okhjfSSA&utm_medium=api&utm_source=4076fe36&v=2D20511C5DE0155EAF3EF9613F2EB60297AA3AC5",
         "score": 6,
         "grade": "D",
         "match": 35,
@@ -26747,6 +26604,27 @@
         "comp_disclosed": false
       },
       {
+        "title": "DevOps Engineer (Remote)",
+        "company": "Outlier Ai",
+        "location": "Manaus, Amazonas, Brasil",
+        "url": "https://www.adzuna.com.br/details/6016441148?utm_medium=api&utm_source=4076fe36",
+        "score": 6,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: devops",
+          "Devops",
+          "LLM",
+          "Level not stated"
+        ],
+        "level": "unstated",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
         "title": "DevOps Engineer - Foundations (ROOT)",
         "company": "1GLOBAL",
         "location": "São Paulo, Estado de São Paulo, Brasil",
@@ -26784,26 +26662,6 @@
           "Level not stated"
         ],
         "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Technology Lead (Devops Engineer) BR",
-        "company": "Decision group",
-        "location": "São Paulo, Estado de São Paulo, Brasil",
-        "url": "https://www.adzuna.com.br/details/6011533212?utm_medium=api&utm_source=4076fe36",
-        "score": 6,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: devops",
-          "Differentiator: Sso",
-          "Devops"
-        ],
-        "level": "senior",
         "salary_min": null,
         "salary_max": null,
         "comp_disclosed": false
@@ -27253,27 +27111,6 @@
         "comp_disclosed": false
       },
       {
-        "title": "Software Developer Engineer – AI ORIENTATION (AI Agent Software Engineer) Engenheiro(a) de Software Especialista em Agentes de IA",
-        "company": "Decision group",
-        "location": "São Paulo, Estado de São Paulo, Brasil",
-        "url": "https://www.adzuna.com.br/details/6011533403?utm_medium=api&utm_source=4076fe36",
-        "score": 6,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: ai agent",
-          "Ai Agent",
-          "Ai Agents",
-          "Level not stated"
-        ],
-        "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
         "title": "Machine Learning Engineer",
         "company": "Fusemachines",
         "location": "São Paulo, Estado de São Paulo, Brasil",
@@ -27705,25 +27542,6 @@
         "comp_disclosed": false
       },
       {
-        "title": "Principal DevOps Engineer",
-        "company": "Cision",
-        "location": "Brazil,  Mexico",
-        "url": "https://jobicy.com/jobs/169601-principal-devops-engineer-3",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: devops",
-          "Devops"
-        ],
-        "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
         "title": "Engineering Manager - Developer Tools (Starcraft)",
         "company": "Canonical",
         "location": "LATAM,  Canada,  USA",
@@ -27860,7 +27678,7 @@
         "title": "Platform Engineer",
         "company": "STAND 8",
         "location": "Cherry Hills, Arapahoe County, US",
-        "url": "https://www.adzuna.com/land/ad/6008696732?se=EvMqS7v98RGciIjD5E_brA&utm_medium=api&utm_source=4076fe36&v=27B8A14BDA38997AE218631EFCCBA3D1742F84AD",
+        "url": "https://www.adzuna.com/land/ad/6008696732?se=LLAcn_j98RGwR-gctU1baw&utm_medium=api&utm_source=4076fe36&v=27B8A14BDA38997AE218631EFCCBA3D1742F84AD",
         "score": 4,
         "grade": "D",
         "match": 35,
@@ -28623,26 +28441,6 @@
         "comp_disclosed": false
       },
       {
-        "title": "AI Prompt Engineer",
-        "company": "Join ready",
-        "location": "México",
-        "url": "https://www.adzuna.com.mx/details/5992191213?utm_medium=api&utm_source=4076fe36",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: prompt engineer",
-          "LLM",
-          "Level not stated"
-        ],
-        "level": "unstated",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
         "title": "SRE Engineer - REMOTO",
         "company": "Verity",
         "location": "São Paulo, Estado de São Paulo, Brasil",
@@ -29113,6 +28911,25 @@
         "comp_disclosed": false
       },
       {
+        "title": "CTO",
+        "company": "Fastbuilt",
+        "location": "Blumenau, Santa Catarina, Brasil",
+        "url": "https://www.adzuna.com.br/details/6016441334?utm_medium=api&utm_source=4076fe36",
+        "score": 4,
+        "grade": "D",
+        "match": 35,
+        "visa": false,
+        "us_sponsor": false,
+        "reasons": [
+          "Title match: cto",
+          "Differentiator: Sso"
+        ],
+        "level": "senior",
+        "salary_min": null,
+        "salary_max": null,
+        "comp_disclosed": false
+      },
+      {
         "title": "Chief Technology Officer - CTO",
         "company": "Hiring",
         "location": "Brasil",
@@ -29330,25 +29147,6 @@
         "us_sponsor": false,
         "reasons": [
           "Title match: cto"
-        ],
-        "level": "senior",
-        "salary_min": null,
-        "salary_max": null,
-        "comp_disclosed": false
-      },
-      {
-        "title": "Engenheiro(a) de Software com Foco em Inteligência Artificial (AI Agent Software Engineer) SR",
-        "company": "Decision group",
-        "location": "São Paulo, Estado de São Paulo, Brasil",
-        "url": "https://www.adzuna.com.br/details/6011533364?utm_medium=api&utm_source=4076fe36",
-        "score": 4,
-        "grade": "D",
-        "match": 35,
-        "visa": false,
-        "us_sponsor": false,
-        "reasons": [
-          "Title match: ai agent",
-          "Ai Agent"
         ],
         "level": "senior",
         "salary_min": null,
@@ -30978,26 +30776,6 @@
       "comp_disclosed": false
     },
     {
-      "title": "Senior Machine Learning Engineer",
-      "company": "Blanc Labs",
-      "location": "Colombia",
-      "url": "https://himalayas.app/companies/blanc-labs/jobs/senior-machine-learning-engineer-4841476643?utm_source=api",
-      "score": 30,
-      "grade": "A",
-      "match": 99,
-      "visa": false,
-      "us_sponsor": false,
-      "reasons": [
-        "Title match: machine learning engineer",
-        "Differentiator: Sso",
-        "Reliability"
-      ],
-      "level": "senior",
-      "salary_min": null,
-      "salary_max": null,
-      "comp_disclosed": false
-    },
-    {
       "title": "Senior Agentic AI Developer – Microsoft Copilot Studio",
       "company": "Talan",
       "location": "Brazil",
@@ -31153,26 +30931,6 @@
         "Title match: agentic ai",
         "Reliability",
         "Platform"
-      ],
-      "level": "senior",
-      "salary_min": null,
-      "salary_max": null,
-      "comp_disclosed": false
-    },
-    {
-      "title": "Senior Machine Learning Engineer",
-      "company": "Blanc Labs",
-      "location": "Colombia",
-      "url": "https://himalayas.app/companies/blanc-labs/jobs/senior-machine-learning-engineer-4841476643?utm_source=api",
-      "score": 30,
-      "grade": "A",
-      "match": 99,
-      "visa": false,
-      "us_sponsor": false,
-      "reasons": [
-        "Title match: machine learning engineer",
-        "Differentiator: Sso",
-        "Reliability"
       ],
       "level": "senior",
       "salary_min": null,
@@ -32976,6 +32734,26 @@
       "comp_disclosed": false
     },
     {
+      "title": "Technical Engineering Manager - Cloud/Dev Ops, Remote: Colombia - Costa Rica , F",
+      "company": "Gorilla Logic",
+      "location": "Colombia, Costa Rica",
+      "url": "https://himalayas.app/companies/gorilla-logic/jobs/technical-engineering-manager-cloud-dev-ops-remote-colombia-costa-rica-f?utm_source=api",
+      "score": 19,
+      "grade": "A",
+      "match": 95,
+      "visa": false,
+      "us_sponsor": false,
+      "reasons": [
+        "Title match: engineering manager",
+        "Site Reliability",
+        "Reliability"
+      ],
+      "level": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "comp_disclosed": false
+    },
+    {
       "title": "Technical Engineering Manager - SD, Remote: Colombia - Costa Rica, Fulltime",
       "company": "Gorilla Logic",
       "location": "Colombia, Costa Rica",
@@ -33115,6 +32893,26 @@
         "Level not stated"
       ],
       "level": "unstated",
+      "salary_min": null,
+      "salary_max": null,
+      "comp_disclosed": false
+    },
+    {
+      "title": "Technical Engineering Manager - Cloud/Dev Ops, Remote: Colombia - Costa Rica , F",
+      "company": "Gorilla Logic",
+      "location": "Colombia, Costa Rica",
+      "url": "https://himalayas.app/companies/gorilla-logic/jobs/technical-engineering-manager-cloud-dev-ops-remote-colombia-costa-rica-f?utm_source=api",
+      "score": 19,
+      "grade": "A",
+      "match": 95,
+      "visa": false,
+      "us_sponsor": false,
+      "reasons": [
+        "Title match: engineering manager",
+        "Site Reliability",
+        "Reliability"
+      ],
+      "level": "senior",
       "salary_min": null,
       "salary_max": null,
       "comp_disclosed": false
@@ -33473,7 +33271,7 @@
       "title": "Site Reliability Engineer SRE and DevOps Specialist",
       "company": "Indra",
       "location": "Madrid, España",
-      "url": "https://www.adzuna.es/land/ad/5954144525?se=PFgpY7v98RGWs6h56n4L7Q&utm_medium=api&utm_source=4076fe36&v=CC5C752EE023F7479034CDA63DFFD2EF04EA90EC",
+      "url": "https://www.adzuna.es/details/5954144525?utm_medium=api&utm_source=4076fe36",
       "score": 16,
       "grade": "A",
       "match": 80,
@@ -33971,9 +33769,9 @@
   "warnings": [
     "greenhouse:abnormalsecurity:HTTPError",
     "greenhouse:cribl:HTTPError",
-    "microsoft:HTTP429:machine learning engineer",
+    "microsoft:HTTP429:llm engineer",
     "microsoft:HTTP429:prompt engineer",
-    "microsoft:HTTP429:senior sre lead",
+    "microsoft:HTTP429:senior ai engineer",
     "workday:nvidia:HTTPError"
   ],
   "profile_lite": {
