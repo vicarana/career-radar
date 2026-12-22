@@ -160,6 +160,83 @@ class MicrosoftTests(unittest.TestCase):
         self.assertEqual(extra_sources.TRUNCATED, ["microsoft:sre"])
 
 
+def him_job(title="Senior DevOps Engineer", company="Acme Remote", restrictions=(),
+            min_salary=90000, max_salary=120000, period="annual", currency="USD",
+            expiry=None, desc="<p>Run <b>kubernetes</b></p>"):
+    return {"title": title, "companyName": company, "excerpt": "short",
+            "locationRestrictions": list(restrictions), "minSalary": min_salary,
+            "maxSalary": max_salary, "salaryPeriod": period, "currency": currency,
+            "description": desc,
+            "applicationLink": "https://himalayas.app/companies/acme/jobs/1?utm_source=api",
+            "guid": "https://himalayas.app/companies/acme/jobs/1",
+            "expiryDate": expiry, "pubDate": 1}
+
+
+def him_page(jobs):
+    return {"comments": "...", "updatedAt": 1, "offset": 0, "limit": 20,
+            "totalCount": len(jobs), "jobs": jobs}
+
+
+class HimalayasTests(unittest.TestCase):
+    def test_walks_every_page_until_empty(self):
+        pages = [him_page([him_job(), him_job()]), him_page([him_job()]), him_page([])]
+        with mock.patch.object(extra_sources, "_request_json", side_effect=pages):
+            rows = list(extra_sources.himalayas_postings("devops"))
+        self.assertEqual(len(rows), 3)
+
+    def test_row_shape_remote_true_and_html_stripped(self):
+        with mock.patch.object(extra_sources, "_request_json",
+                               return_value=him_page([him_job()])):
+            row = next(extra_sources.himalayas_postings("devops"))
+        self.assertEqual(row["company"], "Acme Remote")
+        self.assertEqual(row["url"], "https://himalayas.app/companies/acme/jobs/1?utm_source=api")
+        self.assertTrue(row["remote"])
+        self.assertNotIn("<", row["desc"])
+        self.assertIn("kubernetes", row["desc"])
+
+    def test_salary_annualized_from_monthly_usd(self):
+        with mock.patch.object(extra_sources, "_request_json", return_value=him_page(
+                [him_job(min_salary=5000, max_salary=7000, period="monthly")])):
+            row = next(extra_sources.himalayas_postings("devops"))
+        self.assertEqual((row["salary_min"], row["salary_max"]), (60000, 84000))
+
+    def test_non_usd_salary_left_unconverted_as_none(self):
+        # No live FX feed in this stdlib-only module: converting EUR/MXN/etc.
+        # to USD would mean guessing a rate, so it's left None instead (see
+        # extra_sources.himalayas_postings docstring).
+        with mock.patch.object(extra_sources, "_request_json",
+                               return_value=him_page([him_job(currency="EUR")])):
+            row = next(extra_sources.himalayas_postings("devops"))
+        self.assertIsNone(row["salary_min"])
+        self.assertIsNone(row["salary_max"])
+
+    def test_keeps_worldwide_and_latam_skips_everything_else(self):
+        jobs = [him_job(title="Worldwide role", restrictions=[]),
+                him_job(title="Chile role", restrictions=["Chile"]),
+                him_job(title="Philippines role", restrictions=["Philippines"])]
+        with mock.patch.object(extra_sources, "_request_json",
+                               side_effect=[him_page(jobs), him_page([])]):
+            rows = list(extra_sources.himalayas_postings("devops"))
+        self.assertEqual({r["title"] for r in rows}, {"Worldwide role", "Chile role"})
+
+    def test_expired_job_is_dropped(self):
+        import time
+        jobs = [him_job(title="Expired", expiry=time.time() - 3600),
+                him_job(title="Live", expiry=time.time() + 3600)]
+        with mock.patch.object(extra_sources, "_request_json",
+                               side_effect=[him_page(jobs), him_page([])]):
+            rows = list(extra_sources.himalayas_postings("devops"))
+        self.assertEqual([r["title"] for r in rows], ["Live"])
+
+    def test_stops_at_page_limit_and_records_it(self):
+        extra_sources.TRUNCATED.clear()
+        with mock.patch.object(extra_sources, "_request_json",
+                               return_value=him_page([him_job()])) as req:
+            list(extra_sources.himalayas_postings("devops"))
+        self.assertEqual(req.call_count, extra_sources.HIMALAYAS_MAX_PAGES)
+        self.assertEqual(extra_sources.TRUNCATED, ["himalayas:devops"])
+
+
 class RetryTests(unittest.TestCase):
     class _Resp:
         def __init__(self, body):

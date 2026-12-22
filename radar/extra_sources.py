@@ -35,6 +35,18 @@ AMAZON_PAGE = 100  # verified: result_limit=100 returns 100 rows.
 AMAZON_MAX_PAGES = 3
 MICROSOFT_PAGE = 10  # verified: the endpoint serves 10 rows per call.
 MICROSOFT_MAX_PAGES = 5
+HIMALAYAS_PAGE = 20  # verified live 2026-12-21: search endpoint's own "limit" is 20, fixed.
+HIMALAYAS_MAX_PAGES = 5
+HIMALAYAS_PAUSE = 0.5  # keyless rate limit isn't a stated number in Himalayas' docs, pace it.
+# Same home-region scope as profile.json's track_e_latam (radar.py), kept as its own literal
+# here since this module deliberately doesn't import radar.py or profile.json. Himalayas
+# reports locationRestrictions as plain country names (verified live 2026-12-21: "Finland",
+# "Mexico"), not city/region text, so this is an exact-match set, not a substring list.
+HIMALAYAS_LATAM = {"Chile", "Argentina", "Colombia", "Mexico", "Brazil", "Peru", "Uruguay"}
+# salaryPeriod -> multiplier to annualize (verified live 2026-12-21: "annual" and "monthly"
+# both seen; hourly/weekly/fortnightly are documented but not observed).
+HIMALAYAS_PERIOD_TO_ANNUAL = {"hourly": 2080, "weekly": 52, "fortnightly": 26,
+                               "monthly": 12, "annual": 1}
 TRUNCATED = []
 RETRY_STATUSES = (429, 503)
 RETRY_MAX = 3
@@ -143,6 +155,62 @@ def getonboard_postings(query):
                    "desc": _TAGS.sub(" ", a.get("description") or ""),
                    "salary_min": lo * 12 if lo else None,
                    "salary_max": hi * 12 if hi else None}
+        page += 1
+
+
+def himalayas_postings(query):
+    """Every open Himalayas posting for one search term, open to Chile, LatAm
+    or worldwide hiring (HIMALAYAS_LATAM; Himalayas' own scope is every
+    country, most of which isn't a fit for Track E, so this filters here
+    rather than passing everything on to radar.py).
+
+    Search pagination (verified live 2026-12-21, https://himalayas.app/jobs/api/search):
+    no cursor, just `page=1,2,3...` until a page returns zero jobs; the
+    page size is fixed at HIMALAYAS_PAGE (20), not caller-settable.
+
+    Per Himalayas' API terms (reviewed 2026-12-21, himalayas.app/api and
+    /terms): the API is free and key-free for this kind of personal,
+    self-run tool, `applicationLink` is used unchanged as the job URL (own
+    visible link back to the source), and expired postings are dropped
+    here rather than kept (expiryDate check) since the terms ask integrators
+    to remove expired jobs themselves.
+
+    salary_min/max: salaryPeriod is NOT auto-annualized by the API (that
+    changed 2026-06-08 per Himalayas' own docs), so it's normalized to a
+    year here via HIMALAYAS_PERIOD_TO_ANNUAL. currency varies per posting
+    (EUR, MXN, USD all verified live) and this module has no live FX feed
+    (stdlib only, and a stale/guessed rate would misstate real comp), so
+    only USD (or no currency stated) is converted; anything else is left
+    as None rather than guessed, same as sources that don't report salary.
+    """
+    page, pages_read = 1, 0
+    while True:
+        if pages_read >= HIMALAYAS_MAX_PAGES:
+            TRUNCATED.append(f"himalayas:{query}")
+            break
+        d = _request_json("https://himalayas.app/jobs/api/search?q="
+                          f"{urllib.parse.quote(query)}&page={page}", pause=HIMALAYAS_PAUSE)
+        pages_read += 1
+        rows = d.get("jobs", [])
+        if not rows:
+            break
+        now = time.time()
+        for j in rows:
+            restrictions = j.get("locationRestrictions") or []
+            if restrictions and not any(c in HIMALAYAS_LATAM for c in restrictions):
+                continue
+            expiry = j.get("expiryDate")
+            if expiry and expiry < now:
+                continue
+            lo, hi = j.get("minSalary"), j.get("maxSalary")
+            mult = HIMALAYAS_PERIOD_TO_ANNUAL.get(j.get("salaryPeriod") or "annual", 1)
+            convert = j.get("currency") in (None, "USD")
+            yield {"title": j.get("title"), "company": j.get("companyName"),
+                   "location": ", ".join(restrictions) or "Worldwide",
+                   "url": j.get("applicationLink") or j.get("guid"), "remote": True,
+                   "desc": _TAGS.sub(" ", j.get("description") or j.get("excerpt") or ""),
+                   "salary_min": lo * mult if (convert and lo) else None,
+                   "salary_max": hi * mult if (convert and hi) else None}
         page += 1
 
 

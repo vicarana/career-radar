@@ -277,6 +277,14 @@ def src_amazon(qs):
     return _from_queries("amazon", qs, extra_sources.amazon_postings)
 
 
+def src_himalayas(qs):
+    """Himalayas, a global remote-jobs board with a free public API. Only
+    jobs open to Chile, LatAm or worldwide hiring reach here (filtered in
+    extra_sources.himalayas_postings itself, Himalayas' own scope is every
+    country); feeds Tracks B and E."""
+    return _from_queries("himalayas", qs, extra_sources.himalayas_postings)
+
+
 def src_microsoft(qs):
     """Microsoft's public careers search JSON (apply.careers.microsoft.com)."""
     return _from_queries("microsoft", qs, extra_sources.microsoft_postings)

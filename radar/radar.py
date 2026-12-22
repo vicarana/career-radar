@@ -23,7 +23,7 @@ import urllib.parse
 import extra_sources
 from sources import (  # noqa: F401  (re-exported: tests patch radar.src_*)
     ATTEMPTED, WARN, UA, UNDISCLOSED_COMPANY, _get, _job, humanize_company, src_adzuna, src_amazon,
-    src_arbeitnow, src_ashby, src_getonboard, src_greenhouse, src_jobicy, src_lever,
+    src_arbeitnow, src_ashby, src_getonboard, src_greenhouse, src_himalayas, src_jobicy, src_lever,
     src_microsoft, src_remotive, src_remoteok, src_workday)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -427,6 +427,7 @@ def main():
         "ashby": src_ashby(companies.get("ashby", []), companies),
         "workday": src_workday(companies.get("workday", []), search_titles),
         "getonboard": src_getonboard(search_titles),
+        "himalayas": src_himalayas(search_titles),
         "amazon": src_amazon(search_titles),
         "microsoft": src_microsoft(search_titles),
         # Adzuna, one call set per country (its API has no global search).

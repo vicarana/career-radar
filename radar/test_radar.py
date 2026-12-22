@@ -330,6 +330,7 @@ class NoSilentCapTests(unittest.TestCase):
                 mock.patch.object(radar, "src_ashby", empty), \
                 mock.patch.object(radar, "src_workday", empty), \
                 mock.patch.object(radar, "src_getonboard", empty), \
+                mock.patch.object(radar, "src_himalayas", empty), \
                 mock.patch.object(radar, "src_amazon", empty), \
                 mock.patch.object(radar, "src_microsoft", empty), \
                 mock.patch.object(radar, "src_adzuna", empty):
@@ -362,6 +363,7 @@ class NoSilentCapTests(unittest.TestCase):
                 mock.patch.object(radar, "src_ashby", empty), \
                 mock.patch.object(radar, "src_workday", empty), \
                 mock.patch.object(radar, "src_getonboard", empty), \
+                mock.patch.object(radar, "src_himalayas", empty), \
                 mock.patch.object(radar, "src_amazon", empty), \
                 mock.patch.object(radar, "src_microsoft", empty), \
                 mock.patch.object(radar, "src_adzuna", empty):
