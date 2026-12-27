@@ -1,8 +1,8 @@
-# career-radar - 2026-12-26 11:13 UTC
+# career-radar - 2026-12-27 11:14 UTC
 Sources OK: 10/13
 
 
-## 75%+ match, strongest-fit postings (191)
+## 75%+ match, strongest-fit postings (189)
 - 99% Principal DevOps Engineer @ Brandwatch (Brazil, Mexico) https://himalayas.app/companies/brandwatch/jobs/principal-devops-engineer?utm_source=api
 - 99% Principal DevOps Engineer @ Cision (Brazil, Mexico) https://himalayas.app/companies/cision/jobs/principal-devops-engineer?utm_source=api
 - 99% Principal DevOps Engineer @ Brandwatch (Brazil, Mexico) https://himalayas.app/companies/brandwatch/jobs/principal-devops-engineer?utm_source=api
@@ -19,7 +19,7 @@ Sources OK: 10/13
 - 99% Staff Site Reliability Engineer @ Wikimedia Foundation (Brazil, Canada, Colombia, Germany, Ghana, India, Indonesia, Italy, Kenya, Mexico, Morocco, Netherlands, Poland, Singapore, South Africa, Spain, Switzerland, United Kingdom, United States) https://himalayas.app/companies/wikimedia-foundation/jobs/staff-site-reliability-engineer?utm_source=api
 - 99% Senior DevOps / Infrastructure Engineer (Americas, US time zones) @ Startale (Argentina, Belize, Bermuda, Bolivia, Brazil, Canada, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Guatemala, Guyana, Honduras, Mexico, Nicaragua, Panama, Paraguay, Peru, Saint Pierre and Miquelon, Suriname, United States, United States Minor Outlying Islands, Uruguay, Venezuela) https://himalayas.app/companies/startale/jobs/senior-devops-infrastructure-engineer-americas-us-time-zones?utm_source=api
 
-## Track D - US (sponsorship not guaranteed, check per-role) (171)
+## Track D - US (sponsorship not guaranteed, check per-role) (175)
 - Principal DevOps Engineer @ Brandwatch (Brazil, Mexico) s50 https://himalayas.app/companies/brandwatch/jobs/principal-devops-engineer?utm_source=api
 - Principal DevOps Engineer @ Cision (Brazil, Mexico) s50 https://himalayas.app/companies/cision/jobs/principal-devops-engineer?utm_source=api
 - Staff Site Reliability Engineer @ Wikimedia Foundation (Brazil, Canada, Colombia, Germany, Ghana, India, Indonesia, Italy, Kenya, Mexico, Morocco, Netherlands, Poland, Singapore, South Africa, Spain, Switzerland, United Kingdom, United States) s40 https://himalayas.app/companies/wikimedia-foundation/jobs/staff-site-reliability-engineer?utm_source=api
@@ -37,11 +37,11 @@ Sources OK: 10/13
 - AI Engineer @ Blend360 (Mexico) s27 https://himalayas.app/companies/blend360/jobs/ai-engineer-6472091792?utm_source=api
 - sre pleno @ Enjoei (Brazil) s26 https://himalayas.app/companies/enjoei/jobs/sre-pleno?utm_source=api
 - Site Reliability Engineer (SRE) - Senior @ Softvaro (Brazil) s25 https://himalayas.app/companies/softvaro/jobs/site-reliability-engineer-sre-senior?utm_source=api
+- Senior Machine Learning Engineer @ Virtasant (Brazil, Canada, Mexico) s25 https://himalayas.app/companies/virtasant/jobs/senior-machine-learning-engineer?utm_source=api
 - [8SO] Senior AI Engineer – AI Agent & MCP Access @ Software Mind (Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.) s24 https://himalayas.app/companies/software-mind/jobs/8so-senior-ai-engineer-ai-agent-mcp-access?utm_source=api
 - DevOps Engineer - AI Model Evaluator @ Mercor (Albania, Australia, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Costa Rica, Croatia, Czechia, Denmark, El Salvador, Estonia, Finland, France, Germany, Greece, Guatemala, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Mexico, Monaco, Netherlands, North Macedonia, Norway, Panama, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States) s23 https://himalayas.app/companies/mercor/jobs/devops-engineer-ai-model-evaluator-4622725507?utm_source=api
-- 1040 - AI Engineer (Agentic Systems / LLMs) · Senior · LATAM @ Darwoft (Argentina) s22 https://himalayas.app/companies/darwoft/jobs/1040-ai-engineer-agentic-systems-llms-senior-latam?utm_source=api
 
-## Track C - Europe (sponsorship not guaranteed, check per-role) (389)
+## Track C - Europe (sponsorship not guaranteed, check per-role) (371)
 - Staff Site Reliability Engineer @ Wikimedia Foundation (Brazil, Canada, Colombia, Germany, Ghana, India, Indonesia, Italy, Kenya, Mexico, Morocco, Netherlands, Poland, Singapore, South Africa, Spain, Switzerland, United Kingdom, United States) s40 https://himalayas.app/companies/wikimedia-foundation/jobs/staff-site-reliability-engineer?utm_source=api
 - Senior Site Reliability Engineer @ Wikimedia Foundation (Brazil, Canada, Colombia, Germany, Ghana, India, Indonesia, Italy, Kenya, Mexico, Morocco, Netherlands, Poland, Singapore, South Africa, Spain, Switzerland, United Kingdom, United States) s35 https://himalayas.app/companies/wikimedia-foundation/jobs/senior-site-reliability-engineer?utm_source=api
 - Senior Backend & AI Agent Engineer @ Immiland Canada (Colombia) s34 https://himalayas.app/companies/immiland-canada/jobs/senior-backend-ai-agent-engineer?utm_source=api
@@ -49,21 +49,21 @@ Sources OK: 10/13
 - Senior Agentic AI Developer – Microsoft Copilot Studio @ Talan (Argentina) s30 https://himalayas.app/companies/talan/jobs/senior-agentic-ai-developer-microsoft-copilot-studio-9248634490?utm_source=api
 - Senior Agentic AI Developer – Microsoft Copilot Studio @ Talan (Colombia) s30 https://himalayas.app/companies/talan/jobs/senior-agentic-ai-developer-microsoft-copilot-studio-6437792134?utm_source=api
 - Senior Site Reliability Engineer (SRE) @ Swile (Brazil) s28 https://himalayas.app/companies/swile/jobs/senior-site-reliability-engineer-sre-9096089273?utm_source=api
-- Onsite SRE Engineer (Lisbon) — Build scalable cloud systems @ Air Apps (Nederland) s25 [VISA] https://www.adzuna.nl/land/ad/6021191555?se=WikxOR0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=4076fe36&v=40C69ECABEA355C95143D98E98A091792267C8F3
 - DevOps Engineer - AI Model Evaluator @ Mercor (Albania, Australia, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Costa Rica, Croatia, Czechia, Denmark, El Salvador, Estonia, Finland, France, Germany, Greece, Guatemala, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Mexico, Monaco, Netherlands, North Macedonia, Norway, Panama, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States) s23 https://himalayas.app/companies/mercor/jobs/devops-engineer-ai-model-evaluator-4622725507?utm_source=api
-- Site Reliability Engineer @ CodeMind AI, LLC (Nederland) s23 https://www.adzuna.nl/land/ad/6021195034?se=WikxOR0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=4076fe36&v=94B9EA7F8A37E1B8B62CD7C1FA40E3FF3D5AA1BD
 - AI Engineer Specialist | Agentic Commerce @ Getnet (Brazil) s21 [VISA] https://himalayas.app/companies/getnet-net/jobs/ai-engineer-specialist-agentic-commerce?utm_source=api
 - Senior Site Reliability Engineer, Agent Engine @ MongoDB (Dublin) s20 https://www.mongodb.com/careers/job/?gh_jid=8366599
 - Senior AI Reliability Engineer - LLMOps - Agentic AI @ ERNI Spain (Barcelona, España) s19 https://www.adzuna.es/details/5976577199?utm_medium=api&utm_source=4076fe36
-- DevOps Engineer @ Ocho (Belfast, Northern Ireland, UK) s16 https://www.adzuna.co.uk/jobs/land/ad/6017169398?se=eiRTKR0B8hGavoKd6g1hSw&utm_medium=api&utm_source=4076fe36&v=83013EC5BDFC1752DC0D8B63F8AA6D4E96A7C9F8
+- DevOps Engineer @ Ocho (Belfast, Northern Ireland, UK) s16 https://www.adzuna.co.uk/jobs/land/ad/6017169398?se=MEBfbeYB8hGA29YnOt3neg&utm_medium=api&utm_source=4076fe36&v=83013EC5BDFC1752DC0D8B63F8AA6D4E96A7C9F8
 - DevOps Engineer @ Ocho People (County Antrim, Northern Ireland, UK) s16 https://www.adzuna.co.uk/jobs/details/6017453084?utm_medium=api&utm_source=4076fe36
-- Senior SRE: Cloud Reliability, Automation & Observability @ HeadFirst Group (Nederland) s16 https://www.adzuna.nl/land/ad/6021257775?se=WikxOR0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=4076fe36&v=820D756D8E7499EC25C35E087D8ECC46DF3FBDAF
 - DevOps / Site Reliability Engineer (SRE) @ S.i.m.o.n. Llc (Barcelona, España) s16 https://www.adzuna.es/details/5972412378?utm_medium=api&utm_source=4076fe36
-- Hybrid SRE — Scale Cloud, Pipelines & Incident Readiness @ Funda (Nederland) s15 https://www.adzuna.nl/land/ad/6021241790?se=WikxOR0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=4076fe36&v=395E89AFB2FEEE63BFA6E5DF8A08BC40BC7F21D0
+- Cloud and Platform Engineer @ SwissPeak Partners GmbH (Zurich, Zürich, Switzerland) s15 https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-409680
 - Senior Site Reliability Engineer (SRE & Platform Reliability) @ Affirm (Remote Poland) s14 https://job-boards.greenhouse.io/affirm/jobs/8218346003
 - Senior Site Reliability Engineer (SRE & Platform Reliability) @ Affirm (Remote Spain) s14 https://job-boards.greenhouse.io/affirm/jobs/8218344003
+- Site Reliability Engineer - Platform Engineering @ N26 (Barcelona, España) s14 https://www.adzuna.es/details/5972383234?utm_medium=api&utm_source=4076fe36
+- Senior Network Site Reliability Engineer (NetSRE) @ Jobgether (España) s14 https://www.adzuna.es/details/5972418846?utm_medium=api&utm_source=4076fe36
+- Site Reliability Engineer (SRE) - CDO Area @ Telefonica Global Solutions Usa (Madrid, España) s14 https://www.adzuna.es/details/5972404149?utm_medium=api&utm_source=4076fe36
 
-## Track E - LatAm/Chile (no relocation needed) (408)
+## Track E - LatAm/Chile (no relocation needed) (402)
 - Principal DevOps Engineer @ Brandwatch (Brazil, Mexico) s50 https://himalayas.app/companies/brandwatch/jobs/principal-devops-engineer?utm_source=api
 - Principal DevOps Engineer @ Cision (Brazil, Mexico) s50 https://himalayas.app/companies/cision/jobs/principal-devops-engineer?utm_source=api
 - DevOps / Site Reliability Engineer @ Somnio Software (Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.) s46 https://himalayas.app/companies/somnio-software/jobs/devops-site-reliability-engineer?utm_source=api
@@ -71,7 +71,6 @@ Sources OK: 10/13
 - Staff Site Reliability Engineer @ Wikimedia Foundation (Brazil, Canada, Colombia, Germany, Ghana, India, Indonesia, Italy, Kenya, Mexico, Morocco, Netherlands, Poland, Singapore, South Africa, Spain, Switzerland, United Kingdom, United States) s40 https://himalayas.app/companies/wikimedia-foundation/jobs/staff-site-reliability-engineer?utm_source=api
 - Senior DevOps / Infrastructure Engineer (Americas, US time zones) @ Startale (Argentina, Belize, Bermuda, Bolivia, Brazil, Canada, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Guatemala, Guyana, Honduras, Mexico, Nicaragua, Panama, Paraguay, Peru, Saint Pierre and Miquelon, Suriname, United States, United States Minor Outlying Islands, Uruguay, Venezuela) s39 https://himalayas.app/companies/startale/jobs/senior-devops-infrastructure-engineer-americas-us-time-zones?utm_source=api
 - Senior DevOps Engineer - Azure & Kubernetes @ Techifide (Brazil) s38 https://himalayas.app/companies/techifide/jobs/senior-devops-engineer-azure-kubernetes?utm_source=api
-- DevOps Engineer/SRE @ Corva (Argentina) s38 https://himalayas.app/companies/corva/jobs/devops-engineer-sre?utm_source=api
 - Senior AI Agent Engineer @ Fusemachines (Mexico) s38 https://himalayas.app/companies/fusemachines/jobs/senior-ai-agent-engineer-9729457611?utm_source=api
 - Senior Data & LLM Engineer (AI‑Ready Data & Agentic Systems) @ Blue Orange Digital (Brazil, Chile, Colombia, Mexico, Panama, Peru) s38 https://himalayas.app/companies/blue-orange-digital/jobs/senior-data-llm-engineer-ai-ready-data-agentic-systems?utm_source=api
 - Senior Site Reliability Engineer @ Wikimedia Foundation (Brazil, Canada, Colombia, Germany, Ghana, India, Indonesia, Italy, Kenya, Mexico, Morocco, Netherlands, Poland, Singapore, South Africa, Spain, Switzerland, United Kingdom, United States) s35 https://himalayas.app/companies/wikimedia-foundation/jobs/senior-site-reliability-engineer?utm_source=api
@@ -84,8 +83,9 @@ Sources OK: 10/13
 - Senior Agentic AI Developer – Microsoft Copilot Studio @ Talan (Argentina) s30 https://himalayas.app/companies/talan/jobs/senior-agentic-ai-developer-microsoft-copilot-studio-9248634490?utm_source=api
 - Senior Agentic AI Developer – Microsoft Copilot Studio @ Talan (Colombia) s30 https://himalayas.app/companies/talan/jobs/senior-agentic-ai-developer-microsoft-copilot-studio-6437792134?utm_source=api
 - Senior Machine Learning Engineer @ Blanc Labs (Colombia) s30 https://himalayas.app/companies/blanc-labs/jobs/senior-machine-learning-engineer-4841476643?utm_source=api
+- 38880 - DevOps/SRE Engineer @ Valce Talent Solutions (Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.) s29 https://himalayas.app/companies/valce-talent-solutions/jobs/38880-devops-sre-engineer?utm_source=api
 
-## Track B - Remote/income (464)
+## Track B - Remote/income (463)
 - Principal DevOps Engineer @ Brandwatch (Brazil, Mexico) s50 https://himalayas.app/companies/brandwatch/jobs/principal-devops-engineer?utm_source=api
 - Principal DevOps Engineer @ Cision (Brazil, Mexico) s50 https://himalayas.app/companies/cision/jobs/principal-devops-engineer?utm_source=api
 - DevOps / Site Reliability Engineer @ Somnio Software (Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.) s46 https://himalayas.app/companies/somnio-software/jobs/devops-site-reliability-engineer?utm_source=api
@@ -93,7 +93,6 @@ Sources OK: 10/13
 - Staff Site Reliability Engineer @ Wikimedia Foundation (Brazil, Canada, Colombia, Germany, Ghana, India, Indonesia, Italy, Kenya, Mexico, Morocco, Netherlands, Poland, Singapore, South Africa, Spain, Switzerland, United Kingdom, United States) s40 https://himalayas.app/companies/wikimedia-foundation/jobs/staff-site-reliability-engineer?utm_source=api
 - Senior DevOps / Infrastructure Engineer (Americas, US time zones) @ Startale (Argentina, Belize, Bermuda, Bolivia, Brazil, Canada, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Guatemala, Guyana, Honduras, Mexico, Nicaragua, Panama, Paraguay, Peru, Saint Pierre and Miquelon, Suriname, United States, United States Minor Outlying Islands, Uruguay, Venezuela) s39 https://himalayas.app/companies/startale/jobs/senior-devops-infrastructure-engineer-americas-us-time-zones?utm_source=api
 - Senior DevOps Engineer - Azure & Kubernetes @ Techifide (Brazil) s38 https://himalayas.app/companies/techifide/jobs/senior-devops-engineer-azure-kubernetes?utm_source=api
-- DevOps Engineer/SRE @ Corva (Argentina) s38 https://himalayas.app/companies/corva/jobs/devops-engineer-sre?utm_source=api
 - Senior AI Agent Engineer @ Fusemachines (Mexico) s38 https://himalayas.app/companies/fusemachines/jobs/senior-ai-agent-engineer-9729457611?utm_source=api
 - Senior Data & LLM Engineer (AI‑Ready Data & Agentic Systems) @ Blue Orange Digital (Brazil, Chile, Colombia, Mexico, Panama, Peru) s38 https://himalayas.app/companies/blue-orange-digital/jobs/senior-data-llm-engineer-ai-ready-data-agentic-systems?utm_source=api
 - Senior Site Reliability / Gitops Engineer @ Canonical (Worldwide) s36 https://himalayas.app/companies/canonical/jobs/senior-site-reliability-gitops-engineer?utm_source=api
@@ -106,6 +105,7 @@ Sources OK: 10/13
 - Devops Engineer (Azure) @ Particle41 (Argentina) s30 https://himalayas.app/companies/particle41/jobs/devops-engineer-azure-5170251768?utm_source=api
 - Senior Agentic AI Developer – Microsoft Copilot Studio @ Talan (Brazil) s30 https://himalayas.app/companies/talan/jobs/senior-agentic-ai-developer-microsoft-copilot-studio-8898541879?utm_source=api
 - Senior Agentic AI Developer – Microsoft Copilot Studio @ Talan (Argentina) s30 https://himalayas.app/companies/talan/jobs/senior-agentic-ai-developer-microsoft-copilot-studio-9248634490?utm_source=api
+- Senior Agentic AI Developer – Microsoft Copilot Studio @ Talan (Colombia) s30 https://himalayas.app/companies/talan/jobs/senior-agentic-ai-developer-microsoft-copilot-studio-6437792134?utm_source=api
 
 ## Companies with a real match today - browse their full career page
 - 1Password: https://jobs.ashbyhq.com/1password
